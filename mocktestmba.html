@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PGCET Mock Test</title>
+
+<style>
+body{
+    font-family:Segoe UI;
+    background:#f5f5ff;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:#4B0082;
+}
+
+.timer{
+    position:fixed;
+    top:10px;
+    right:20px;
+    background:#4B0082;
+    color:white;
+    padding:10px 20px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.question{
+    background:white;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+button{
+    display:block;
+    margin:30px auto;
+    padding:12px 25px;
+    background:#4B0082;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.result{
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>PGCET MOCK TEST (100 Questions)</h1>
+<div class="timer" id="timer">02:00:00</div>
+
+<form id="quizForm">
+
+<!-- ✅ KEEP YOUR QUESTIONS HERE (NO CHANGE NEEDED) -->
+<div class="question">
+    <p><b>Directions (Q1–3):</b></p>
+    <p>
+        There are six persons A, B, C, D, E and F in a school. Each teaches two subjects:
+        one compulsory and one optional. D’s optional subject is History while three others
+        have it as compulsory. E and F have Physics as one subject. F’s compulsory subject
+        is Mathematics which is optional for C and E. A has History and English (reverse of D).
+        Chemistry is optional for only one. The only female teacher has English compulsory.
+    </p>
+</div>
+
+<!-- Q1 -->
+<div class="question">
+    <h3>1. What is C’s compulsory subject?</h3>
+    <label><input type="radio" name="q1"> History</label><br>
+    <label><input type="radio" name="q1"> Physics</label><br>
+    <label><input type="radio" name="q1"> Chemistry</label><br>
+    <label><input type="radio" name="q1"> English</label><br>
+</div>
+
+<!-- Q2 -->
+<div class="question">
+    <h3>2. Who has the same subject combination as F?</h3>
+    <label><input type="radio" name="q2"> A</label><br>
+    <label><input type="radio" name="q2"> B</label><br>
+    <label><input type="radio" name="q2"> E</label><br>
+    <label><input type="radio" name="q2"> D</label><br>
+</div>
+
+<!-- Q3 -->
+<div class="question">
+    <h3>3. Which group has History as compulsory subject?</h3>
+    <label><input type="radio" name="q3"> A, C, D</label><br>
+    <label><input type="radio" name="q3"> B, C, D</label><br>
+    <label><input type="radio" name="q3"> C, D</label><br>
+    <label><input type="radio" name="q3"> A, B, C</label><br>
+</div>
+
+<!-- Q4 -->
+<div class="question">
+    <h3>4. Oldest and youngest pair?</h3>
+    <label><input type="radio" name="q4"> F and A</label><br>
+    <label><input type="radio" name="q4"> F and D</label><br>
+    <label><input type="radio" name="q4"> B and F</label><br>
+    <label><input type="radio" name="q4"> F and C</label><br>
+</div>
+
+<!-- Q5 -->
+<div class="question">
+    <h3>5. Noise : Din :: Quiet : ?</h3>
+    <label><input type="radio" name="q5"> Hush</label><br>
+    <label><input type="radio" name="q5"> Dumb</label><br>
+    <label><input type="radio" name="q5"> Gas</label><br>
+    <label><input type="radio" name="q5"> Mouth</label><br>
+</div>
+
+<!-- Q6 -->
+<div class="question">
+    <h3>6. Which number is opposite of 3?</h3>
+    <label><input type="radio" name="q6"> 1</label><br>
+    <label><input type="radio" name="q6"> 5</label><br>
+    <label><input type="radio" name="q6"> 4</label><br>
+    <label><input type="radio" name="q6"> 2</label><br>
+</div>
+
+<!-- Q7 -->
+<div class="question">
+    <h3>7. What is X in the table?</h3>
+    <label><input type="radio" name="q7"> 16</label><br>
+    <label><input type="radio" name="q7"> 17</label><br>
+    <label><input type="radio" name="q7"> 18</label><br>
+    <label><input type="radio" name="q7"> 21</label><br>
+</div>
+
+<!-- Q8 -->
+<div class="question">
+    <h3>8. Find the missing letter</h3>
+    <label><input type="radio" name="q8"> M</label><br>
+    <label><input type="radio" name="q8"> N</label><br>
+    <label><input type="radio" name="q8"> O</label><br>
+    <label><input type="radio" name="q8"> P</label><br>
+</div>
+
+<!-- Q9 -->
+<div class="question">
+    <h3>9. Which term is 1280?</h3>
+    <label><input type="radio" name="q9"> 10th</label><br>
+    <label><input type="radio" name="q9"> 8th</label><br>
+    <label><input type="radio" name="q9"> 9th</label><br>
+    <label><input type="radio" name="q9"> None</label><br>
+</div>
+
+<!-- Q10 -->
+<div class="question">
+    <h3>10. Fill in the blanks: c- bbb- abbbb- abbb</h3>
+    <label><input type="radio" name="q10"> aabcb</label><br>
+    <label><input type="radio" name="q10"> abacb</label><br>
+    <label><input type="radio" name="q10"> abcbb</label><br>
+    <label><input type="radio" name="q10"> bacbb</label><br>
+</div>
+
+<!-- Q11 -->
+ <!-- Q11 -->
+<div class="question">
+    <h3>11. How many pairs of letters are there in the word 'LANGUISH' which have the same letters between them in the word as in the alphabet?</h3>
+    <label><input type="radio" name="q11"> Nil</label><br>
+    <label><input type="radio" name="q11"> One</label><br>
+    <label><input type="radio" name="q11"> Two</label><br>
+    <label><input type="radio" name="q11"> Three</label><br>
+</div>
+
+<!-- Q12 -->
+<div class="question">
+    <h3>12. If the last four letters of the word 'CONCENTRATION' are written in reverse order followed by next two in the reverse order and next three in the reverse order, counting from the end, which letter would be eighth in the new arrangement?</h3>
+    <label><input type="radio" name="q12"> N</label><br>
+    <label><input type="radio" name="q12"> T</label><br>
+    <label><input type="radio" name="q12"> E</label><br>
+    <label><input type="radio" name="q12"> R</label><br>
+</div>
+
+<!-- Q13 -->
+<div class="question">
+    <h3>13. Which would be the proper order of the following in ascending order?</h3>
+    <label><input type="radio" name="q13"> Trillion</label><br>
+    <label><input type="radio" name="q13"> Thousand</label><br>
+    <label><input type="radio" name="q13"> Billion</label><br>
+    <label><input type="radio" name="q13"> Hundred</label><br>
+    <label><input type="radio" name="q13"> Million</label><br>
+</div>
+
+<!-- Q14 -->
+<div class="question">
+    <h3>14. Given that:<br>
+    (i) A is the mother of B<br>
+    (ii) C is the son of A<br>
+    (iii) D is the brother of E<br>
+    (iv) E is the daughter of B<br>
+    The grandmother of 'D' is:</h3>
+    <label><input type="radio" name="q14"> A</label><br>
+    <label><input type="radio" name="q14"> B</label><br>
+    <label><input type="radio" name="q14"> C</label><br>
+    <label><input type="radio" name="q14"> D</label><br>
+</div>
+
+<!-- Q15 -->
+<div class="question">
+    <h3>15. If A+B means A is the sister of B;<br>
+    A-B means A is the brother of B;<br>
+    A×B means A is the daughter of B;<br>
+    Then which of the following shows the relation that 'E' is the maternal uncle of 'F'?</h3>
+    <label><input type="radio" name="q15"> D + F × E</label><br>
+    <label><input type="radio" name="q15"> D − F × E</label><br>
+    <label><input type="radio" name="q15"> D × F + E</label><br>
+    <label><input type="radio" name="q15"> D × F − E</label><br>
+</div>
+
+<!-- Q16 -->
+<div class="question">
+    <h3>16. Directions: For the Assertion (A) and Reason (R) given below, choose the correct alternative:<br>
+    Assertion (A): Nuclear fusion is used to generate electricity.<br>
+    Reason (R): Nuclear power is not used because it cannot be controlled.</h3>
+    <label><input type="radio" name="q16"> Both (A) and (R) are true and (R) is the correct explanation of (A)</label><br>
+    <label><input type="radio" name="q16"> Both (A) and (R) are true and (R) is not the correct explanation of (A)</label><br>
+    <label><input type="radio" name="q16"> (A) is true but (R) is false</label><br>
+    <label><input type="radio" name="q16"> Both (A) and (R) are false</label><br>
+</div>
+
+<!-- Q17 -->
+<div class="question">
+    <h3>17. Five friends P, Q, R, S and T travelled to five different cities of Chennai, Kolkata, Delhi, Bengaluru and Hyderabad by five different modes of transport of Bus, Train, Aeroplane, Car and Boat from Mumbai. The person who travelled to Delhi did not travel by boat, R went to Bengaluru by Car and Q went to Kolkata by aeroplane. S travelled by boat whereas T travelled by train. Mumbai is not connected by bus to Delhi and Chennai.<br>
+    Which of the following combinations of person and mode is not correct?</h3>
+    <label><input type="radio" name="q17"> P – Bus</label><br>
+    <label><input type="radio" name="q17"> Q – Aeroplane</label><br>
+    <label><input type="radio" name="q17"> S – Boat</label><br>
+    <label><input type="radio" name="q17"> T – Aeroplane</label><br>
+</div>
+
+<!-- Q18 -->
+<div class="question">
+    <h3>18. A, B, C, D, E and F are cousins. No two cousins are of the same age, but all have birthdays on the same date. The youngest is 17 years old and the oldest, E, is 22 years old. F is somewhere between B and D in age. A is older than B; C is older than D.<br>
+    Which of the following is not possible?</h3>
+    <label><input type="radio" name="q18"> D is 20 years old</label><br>
+    <label><input type="radio" name="q18"> F is 18 years old</label><br>
+    <label><input type="radio" name="q18"> F is 19 years old</label><br>
+    <label><input type="radio" name="q18"> F is 20 years old</label><br>
+</div>
+
+<!-- Q19 -->
+<div class="question">
+    <h3>19. Kashish goes 30 metres North, then turns right and walks 40 metres, then again turns right and walks 20 metres, then again turns right and walks 40 metres. How many metres is she from her original position?</h3>
+    <label><input type="radio" name="q19"> 10</label><br>
+    <label><input type="radio" name="q19"> 20</label><br>
+    <label><input type="radio" name="q19"> 30</label><br>
+    <label><input type="radio" name="q19"> 40</label><br>
+</div>
+
+<!-- Q20 -->
+<div class="question">
+    <h3>20. What is the angle between the hour and the minute hand when the time is 3:25?</h3>
+    <label><input type="radio" name="q20"> 40.5°</label><br>
+    <label><input type="radio" name="q20"> 47.5°</label><br>
+    <label><input type="radio" name="q20"> 35.5°</label><br>
+    <label><input type="radio" name="q20"> 38.5°</label><br>
+</div>
+<!-- Q21 -->
+<div class="question">
+    <h3>21. Find the missing term in the following series: 1, 3, 4, 9, ?, 27, 10</h3>
+    <label><input type="radio" name="q21"> 7</label><br>
+    <label><input type="radio" name="q21"> 12</label><br>
+    <label><input type="radio" name="q21"> 11</label><br>
+    <label><input type="radio" name="q21"> 13</label><br>
+</div>
+
+<!-- Q22 -->
+<div class="question">
+    <h3>22. Which of the following will replace the question mark (?) in the series AZ, GT, MN, ?, YB</h3>
+    <label><input type="radio" name="q22"> KF</label><br>
+    <label><input type="radio" name="q22"> RX</label><br>
+    <label><input type="radio" name="q22"> SH</label><br>
+    <label><input type="radio" name="q22"> TS</label><br>
+</div>
+
+<!-- Q23 -->
+<div class="question">
+    <h3>23. Find the wrong term in the letter-number series: Q1F, S2E, U6D, W12C, Y88B</h3>
+    <label><input type="radio" name="q23"> S2E</label><br>
+    <label><input type="radio" name="q23"> U6D</label><br>
+    <label><input type="radio" name="q23"> W12C</label><br>
+    <label><input type="radio" name="q23"> Y88B</label><br>
+</div>
+
+<!-- Q24 -->
+<div class="question">
+    <h3>24. 'A' ranks 12th in a rank list of 46 students. What will be the rank of 'A' from the last?</h3>
+    <label><input type="radio" name="q24"> 33</label><br>
+    <label><input type="radio" name="q24"> 34</label><br>
+    <label><input type="radio" name="q24"> 35</label><br>
+    <label><input type="radio" name="q24"> 37</label><br>
+</div>
+
+<!-- Q25 -->
+<div class="question">
+    <h3>25. If it was a Friday on 15th September 2023, then what will be the day on 20th September 2024?</h3>
+    <label><input type="radio" name="q25"> Friday</label>   <br>
+    <label><input type="radio" name="q25"> Saturday</label><br>
+    <label><input type="radio" name="q25"> Sunday</label><br>
+    <label><input type="radio" name="q25"> Monday</label><br>
+</div>
+
+<!-- Q26 -->
+<div class="question">
+    <h3>26. If out of a total 120 students in a school, 5% can play all 3 sports – cricket, hockey and kho-kho, also the number of students who can play any 2 and only 2 of the above sports is 30 and the students who can play only cricket is 40, then what is the total number of students who can play only hockey or kho-kho alone?</h3>
+    <label><input type="radio" name="q26"> 30</label><br>
+    <label><input type="radio" name="q26"> 38</label><br>
+    <label><input type="radio" name="q26"> 44</label><br>
+    <label><input type="radio" name="q26"> 45</label><br>
+</div>
+
+<!-- Q27 -->
+<div class="question">
+    <h3>27. Find the missing number from the given options:</h3>
+    <label><input type="radio" name="q27"> 35</label><br>
+    <label><input type="radio" name="q27"> 36</label><br>
+    <label><input type="radio" name="q27"> 37</label><br>
+    <label><input type="radio" name="q27"> 38</label><br>
+</div>
+
+<!-- Q28 -->
+<div class="question">
+    <h3>28. A family consists of members A, B, C, D, E and F. B is the son of C but C is not the mother of B. A and C are a married couple. E is the brother of C. D is the daughter of A. F is the brother of A. How many female members are there in the family?</h3>
+    <label><input type="radio" name="q28"> One</label><br>
+    <label><input type="radio" name="q28"> Two</label><br>
+    <label><input type="radio" name="q28"> Three</label><br>
+    <label><input type="radio" name="q28"> Four</label><br>
+</div>
+
+<!-- Q29 -->
+<div class="question">
+    <h3>29. Two candles are of different lengths and thickness. The short and long ones can burn respectively for 3.5 hours and 5 hours. After burning for 2 hours, the lengths of candles are equal. What fraction of the long candle’s height was the short candle initially?</h3>
+    <label><input type="radio" name="q29"> 2/7</label><br>
+    <label><input type="radio" name="q29"> 5/7</label><br>
+    <label><input type="radio" name="q29"> 3/5</label><br>
+    <label><input type="radio" name="q29"> 4/5</label><br>
+</div>
+
+<!-- Q30 -->
+<div class="question">
+    <h3>30. A mother was asked how many gifts she had in the bag. She replied that there were dolls but six, cars but six, and all books but six. How many gifts had she in all?</h3>
+    <label><input type="radio" name="q30"> 9</label><br>
+    <label><input type="radio" name="q30"> 18</label><br>
+    <label><input type="radio" name="q30"> 27</label><br>
+    <label><input type="radio" name="q30"> 36</label><br>
+</div>
+<!-- Q31 -->
+<div class="question">
+    <h3>31. In a school, 120 boys have registered for a singles carrom tournament. Each match eliminates one player. How many matches are to be organized to determine the champion?</h3>
+    <label><input type="radio" name="q31"> 60</label><br>
+    <label><input type="radio" name="q31"> 61</label><br>
+    <label><input type="radio" name="q31"> 119</label><br>
+    <label><input type="radio" name="q31"> 120</label><br>
+</div>
+
+<!-- Q32 -->
+<div class="question">
+    <h3>32. Reena, Rita and Zoha are three friends. Reena is the eldest followed by Rita and Zoha. Reena is 2 years older than Rita and 5 years older than Zoha. The sum of the present age of Reena and Zoha is 3 times the age of Rita 5 years ago. What is the current age of Rita?</h3>
+    <label><input type="radio" name="q32"> 12 years</label><br>
+    <label><input type="radio" name="q32"> 14 years</label><br>
+    <label><input type="radio" name="q32"> 16 years</label><br>
+    <label><input type="radio" name="q32"> 18 years</label><br>
+</div>
+
+<!-- Q33 -->
+<div class="question">
+    <h3>33. A person needs to find the fastest two horses from 16 horses. Only a race of 4 horses can be conducted at a time. What is the minimum number of races to be conducted to determine the fastest two? (Assume that horses will not get tired at all and time cannot be measured)</h3>
+    <label><input type="radio" name="q33"> 6</label><br>
+    <label><input type="radio" name="q33"> 7</label><br>
+    <label><input type="radio" name="q33"> 8</label><br>
+    <label><input type="radio" name="q33"> 16</label><br>
+</div>
+
+<!-- Q34 -->
+<div class="question">
+    <h3>34. In this multiplication question, the five letters represent five different digits. What are the actual figures? There is no zero. SEAM × T = MEATS</h3>
+    <label><input type="radio" name="q34"> M = 3, E = 9, A = 7, T = 4, S = 8</label><br>
+    <label><input type="radio" name="q34"> M = 4, E = 3, A = 9, T = 7, S = 8</label><br>
+    <label><input type="radio" name="q34"> M = 4, E = 3, A = 9, T = 7, S = 8</label><br>
+    <label><input type="radio" name="q34"> M = 3, E = 9, A = 7, T = 4, S = 8</label><br>
+</div>
+
+<!-- Q35 -->
+<div class="question">
+    <h3>35. A family has husband, wife, and three children A, B, and C. The present age of the husband is 5 years more than the wife’s present age. Wife’s present age is twice the present age of A. The present age of A is 12 years more than the present age of B. B’s present age is 2 times the present age of C. If C is 12 years old at present, what is the present age of the husband’s friend Ram who is 15 years younger than the husband?</h3>
+    <label><input type="radio" name="q35"> 30 years</label><br>
+    <label><input type="radio" name="q35"> 50 years</label><br>
+    <label><input type="radio" name="q35"> 62 years</label><br>
+    <label><input type="radio" name="q35"> 80 years</label><br>
+</div>
+
+<!-- Q36 -->
+<div class="question">
+    <h3>36. A sprinter goes off the starting block for a 100-meter run and at that instant the second-hand of a stopwatch had pointed towards north. He touches the finishing line exactly after 12 seconds. In which direction did the second hand point when he just crossed the finishing line?</h3>
+    <label><input type="radio" name="q36"> 18° North of East</label><br>
+    <label><input type="radio" name="q36"> 18° East of North</label><br>
+    <label><input type="radio" name="q36"> 72° North of East</label><br>
+    <label><input type="radio" name="q36"> 82° East of North</label><br>
+</div>
+
+<!-- Q37 -->
+<div class="question">
+    <h3>37. Which interchange in sign and number would make the equation correct? (96 + 128) + 64 = 2</h3>
+    <label><input type="radio" name="q37"> + and ÷, 64 and 96</label><br>
+    <label><input type="radio" name="q37"> + and ÷, 64 and 128</label><br>
+    <label><input type="radio" name="q37"> + and ÷, 96 and 128</label><br>
+    <label><input type="radio" name="q37"> + and ÷, 96 and 128</label><br>
+</div>
+
+<!-- Q38 -->
+<div class="question">
+    <h3>38. When a coin is tossed 4 times, what is the probability of getting at most 3 heads?</h3>
+    <label><input type="radio" name="q38"> 0.25</label><br>
+    <label><input type="radio" name="q38"> 0.9375</label><br>
+    <label><input type="radio" name="q38"> 0.6875</label><br>
+    <label><input type="radio" name="q38"> 0.1</label><br>
+</div>
+
+<!-- Q39 -->
+<div class="question">
+    <h3>39. In a consignment of electric lamps, 5% are defective. If a random sample of 8 lamps are inspected, what is the probability that one or more lamps are defective?</h3>
+    <label><input type="radio" name="q39"> 0.6633</label><br>
+    <label><input type="radio" name="q39"> 0.3366</label><br>
+    <label><input type="radio" name="q39"> 0.3333</label><br>
+    <label><input type="radio" name="q39"> 0.6666</label><br>
+</div>
+
+<!-- Q40 -->
+<div class="question">
+    <h3>40. If the mean and standard deviation of the number of correctly answered questions in a test given to 4096 students are 2.5 and √1.875 respectively, what is the estimate of the number of candidates answering 5 questions correctly?</h3>
+    <label><input type="radio" name="q40"> 232</label><br>
+    <label><input type="radio" name="q40"> 234</label><br>
+    <label><input type="radio" name="q40"> 237</label><br>
+    <label><input type="radio" name="q40"> 239</label><br>
+</div>
+<!-- Q41 -->
+<div class="question">
+    <h3>41. Choose the word which is CLOSEST in meaning to the word given in the question. AFFLUENT</h3>
+    <label><input type="radio" name="q41"> Prosperous</label><br>
+    <label><input type="radio" name="q41"> Quick</label><br>
+    <label><input type="radio" name="q41"> Prominent</label><br>
+    <label><input type="radio" name="q41"> Handy</label><br>
+</div>
+
+<!-- Q42 -->
+<div class="question">
+    <h3>42. Choose the word which is OPPOSITE in meaning to the word given below. FRAUD</h3>
+    <label><input type="radio" name="q42"> Impostor</label><br>
+    <label><input type="radio" name="q42"> Swindle</label><br>
+    <label><input type="radio" name="q42"> Forthright</label><br>
+    <label><input type="radio" name="q42"> Miscreant</label><br>
+</div>
+
+<!-- Q43 -->
+<div class="question">
+    <h3>43. Directions: Select the appropriate form of word/phrase from the alternatives given below and fill in the blank in the sentence. Although tired, he refused to ____</h3>
+    <label><input type="radio" name="q43"> give in</label><br>
+    <label><input type="radio" name="q43"> gave in</label><br>
+    <label><input type="radio" name="q43"> giving in</label><br>
+    <label><input type="radio" name="q43"> given in</label><br>
+</div>
+
+<!-- Q44 -->
+<div class="question">
+    <h3>44. Directions: There are five sentences marked as I, II, III, IV, and V. The position of I is fixed as the first sentence of the passage. Choose the most logical sequence.</h3>
+    <p>
+        I. Among the chief sources of education available to Tagore was a quiet garden adjoining his family house.<br>
+        II. It was in this garden too, that he came to understand that the principle of harmony was at work throughout the universe.<br>
+        III. Here he used to spend much of his time, absorbing the peace and beauty of nature.<br>
+        IV. At the same time, he formed the habit of observing and reflecting on things.<br>
+        V. It was through this early contact with nature that he acquired that quality of mood which distinguished him all his life.
+    </p>
+    <label><input type="radio" name="q44"> II- III- V- IV</label><br>
+    <label><input type="radio" name="q44"> II- V- III- IV</label><br>
+    <label><input type="radio" name="q44"> V- IV- II- III</label><br>
+    <label><input type="radio" name="q44"> III- II- V- IV</label><br>
+</div>
+
+<!-- Q45 -->
+<div class="question">
+    <h3>45. Who is the author of 'Paradise Lost'?</h3>
+    <label><input type="radio" name="q45"> William Shakespeare</label><br>
+    <label><input type="radio" name="q45"> William Wordsworth</label><br>
+    <label><input type="radio" name="q45"> John Milton</label><br>
+    <label><input type="radio" name="q45"> John Keats</label><br>
+</div>
+
+<!-- Q46 -->
+<div class="question">
+    <h3>46. One who does a thing for pleasure and not as a profession is called</h3>
+    <label><input type="radio" name="q46"> Apostate</label><br>
+    <label><input type="radio" name="q46"> Arbitrator</label><br>
+    <label><input type="radio" name="q46"> Amateur</label><br>
+    <label><input type="radio" name="q46"> Agnostic</label><br>
+</div>
+
+<!-- Q47 -->
+<div class="question">
+    <h3>47. Select the option that best expresses the meaning of the given phrase: TURN UP.</h3>
+    <label><input type="radio" name="q47"> to turn something on</label><br>
+    <label><input type="radio" name="q47"> to appear unexpectedly</label><br>
+    <label><input type="radio" name="q47"> to wait for somebody</label><br>
+    <label><input type="radio" name="q47"> to lift up something</label><br>
+</div>
+
+<!-- Q48 -->
+<div class="question">
+    <h3>48. Choose the passive form of the following sentence: "We have completed our task before sunset"</h3>
+    <label><input type="radio" name="q48"> Our task has been completed before sunset.</label><br>
+    <label><input type="radio" name="q48"> We had completed our task before sunset.</label><br>
+    <label><input type="radio" name="q48"> Our task had been completed before sunset.</label><br>
+    <label><input type="radio" name="q48"> Our task was completed before sunset.</label><br>
+</div>
+
+<!-- Q49 -->
+<div class="question">
+    <h3>49. Choose the sentence which is grammatically correct</h3>
+    <label><input type="radio" name="q49"> He is capable to support himself.</label><br>
+    <label><input type="radio" name="q49"> He is capable for supporting himself.</label><br>
+    <label><input type="radio" name="q49"> He is capable of supporting himself.</label><br>
+    <label><input type="radio" name="q49"> He was capable to support himself.</label><br>
+</div>
+
+<!-- Q50 -->
+<div class="question">
+    <h3>50. She doesn’t like cricket, ____ does she enjoy hockey.</h3>
+    <label><input type="radio" name="q50"> not</label><br>
+    <label><input type="radio" name="q50"> nor</label><br>
+    <label><input type="radio" name="q50"> and</label><br>
+    <label><input type="radio" name="q50"> or</label><br>
+</div><!-- Q41 -->
+<!-- Q51 -->
+<div class="question">
+    <h3>51. Read the sentence and choose the correct spelling:</h3>
+    <p>"The church has a ____ to helping the poor."</p>
+    <label><input type="radio" name="q51"> commitment</label><br>
+    <label><input type="radio" name="q51"> commitment</label><br>
+    <label><input type="radio" name="q51"> committment</label><br>
+    <label><input type="radio" name="q51"> committment</label><br>
+</div>
+
+<!-- Q52 -->
+<div class="question">
+    <h3>52. Fill in the blank:</h3>
+    <p>Grandmother walked ____ towards the bed after watching the T.V.</p>
+    <label><input type="radio" name="q52"> fairly</label><br>
+    <label><input type="radio" name="q52"> slowly</label><br>
+    <label><input type="radio" name="q52"> down</label><br>
+    <label><input type="radio" name="q52"> mostly</label><br>
+</div>
+
+<!-- Q53 -->
+<div class="question">
+    <h3>53. Pandas belong to the most ____ species of our world.</h3>
+    <label><input type="radio" name="q53"> dangerous</label><br>
+    <label><input type="radio" name="q53"> danger</label><br>
+    <label><input type="radio" name="q53"> variety</label><br>
+    <label><input type="radio" name="q53"> endangered</label><br>
+</div>
+
+<!-- Q54 -->
+<div class="question">
+    <h3>54. About 2000 pandas live in the wilderness and 300 live in ____ zoos around the world.</h3>
+    <label><input type="radio" name="q54"> variety</label><br>
+    <label><input type="radio" name="q54"> various</label><br>
+    <label><input type="radio" name="q54"> similar</label><br>
+    <label><input type="radio" name="q54"> fewer</label><br>
+</div>
+
+<!-- Q55 -->
+<div class="question">
+    <h3>55. Recently, there have been ____ in many countries to save the giant panda.</h3>
+    <label><input type="radio" name="q55"> battles</label><br>
+    <label><input type="radio" name="q55"> elections</label><br>
+    <label><input type="radio" name="q55"> campaigns</label><br>
+    <label><input type="radio" name="q55"> operations</label><br>
+</div>
+
+<!-- Q56 -->
+<div class="question">
+    <h3>56. The animal has been driven away due to deforestation and creation of new ____.</h3>
+    <label><input type="radio" name="q56"> settling</label><br>
+    <label><input type="radio" name="q56"> setters</label><br>
+    <label><input type="radio" name="q56"> settle</label><br>
+    <label><input type="radio" name="q56"> settlements</label><br>
+</div>
+
+<!-- Q57 -->
+<div class="question">
+    <h3>57. Who wrote the book 'Arms and the Man'?</h3>
+    <label><input type="radio" name="q57"> William Wordsworth</label><br>
+    <label><input type="radio" name="q57"> William Shakespeare</label><br>
+    <label><input type="radio" name="q57"> G.B. Shaw</label><br>
+    <label><input type="radio" name="q57"> John Galsworthy</label><br>
+</div>
+
+<!-- Q58 -->
+<div class="question">
+    <h3>58. Who is the author of the poem 'Daffodils'?</h3>
+    <label><input type="radio" name="q58"> William Shakespeare</label><br>
+    <label><input type="radio" name="q58"> John Keats</label><br>
+    <label><input type="radio" name="q58"> T.S. Eliot</label><br>
+    <label><input type="radio" name="q58"> William Wordsworth</label><br>
+</div>
+
+<!-- Q59 -->
+<div class="question">
+    <h3>59. Fill in the blank:</h3>
+    <p>The teacher had asked his students ____ their assignments before the deadline.</p>
+    <label><input type="radio" name="q59"> complete</label><br>
+    <label><input type="radio" name="q59"> to complete</label><br>
+    <label><input type="radio" name="q59"> completing</label><br>
+    <label><input type="radio" name="q59"> completed</label><br>
+</div>
+
+<!-- Q60 -->
+<div class="question">
+    <h3>60. Choose the passive form:</h3>
+    <p>"They drew a circle in the morning."</p>
+    <label><input type="radio" name="q60"> A circle was drawn by them in the morning.</label><br>
+    <label><input type="radio" name="q60"> A circle was being drawn by them in the morning.</label><br>
+    <label><input type="radio" name="q60"> They were drawn a circle in the morning.</label><br>
+    <label><input type="radio" name="q60"> A circle is being drawn by them in the morning.</label><br>
+</div>
+<!-- Q61 -->
+<div class="question">
+    <h3>61. The group of instructions that perform a specific task is called:</h3>
+    <label><input type="radio" name="q61"> Memory</label><br>
+    <label><input type="radio" name="q61"> Control</label><br>
+    <label><input type="radio" name="q61"> Program</label><br>
+    <label><input type="radio" name="q61"> Logic</label><br>
+</div>
+
+<!-- Q62 -->
+<div class="question">
+    <h3>62. The Analytical Engine was developed by:</h3>
+    <label><input type="radio" name="q62"> Von Reibnitz</label><br>
+    <label><input type="radio" name="q62"> Charles Babbage</label><br>
+    <label><input type="radio" name="q62"> Herman Hollerith</label><br>
+    <label><input type="radio" name="q62"> Blaise Pascal</label><br>
+</div>
+
+<!-- Q63 -->
+<div class="question">
+    <h3>63. Which of the following sequence is correct?</h3>
+    <label><input type="radio" name="q63"> Source code → linker → object code → compiler → executable code</label><br>
+    <label><input type="radio" name="q63"> Object code → linker → source code → compiler → executable code</label><br>
+    <label><input type="radio" name="q63"> Source code → compiler → object code → linker → executable code</label><br>
+    <label><input type="radio" name="q63"> Object code → compiler → source code → linker → executable code</label><br>
+</div>
+
+<!-- Q64 -->
+<div class="question">
+    <h3>64. The access time refers to:</h3>
+    <label><input type="radio" name="q64"> Time required to locate and retrieve the data</label><br>
+    <label><input type="radio" name="q64"> Time required to locate the lost data</label><br>
+    <label><input type="radio" name="q64"> Time required to delete the specific data</label><br>
+    <label><input type="radio" name="q64"> Time required to locate the data</label><br>
+</div>
+
+<!-- Q65 -->
+<div class="question">
+    <h3>65. Match the following:</h3>
+    <p>List 1: (i) WWW (ii) URL (iii) IP address (iv) ISP</p>
+    <p>List 2: (a) Website address (b) 192.168.101.3 (c) Internet Service Provider (d) World Wide Web</p>
+    <label><input type="radio" name="q65"> i-d, ii-a, iii-b, iv-c</label><br>
+    <label><input type="radio" name="q65"> i-d, ii-e, iii-b, iv-a</label><br>
+    <label><input type="radio" name="q65"> i-c, ii-a, iii-b, iv-c</label><br>
+    <label><input type="radio" name="q65"> i-b, ii-c, iii-d, iv-a</label><br>
+</div>
+
+<!-- Q66 -->
+<div class="question">
+    <h3>66. Which of the following is not a number system?</h3>
+    <label><input type="radio" name="q66"> Positional</label><br>
+    <label><input type="radio" name="q66"> Octal</label><br>
+    <label><input type="radio" name="q66"> Binary</label><br>
+    <label><input type="radio" name="q66"> Fractional</label><br>
+</div>
+
+<!-- Q67 -->
+<div class="question">
+    <h3>67. The number of distinct symbols used in a number system is called:</h3>
+    <label><input type="radio" name="q67"> Complement</label><br>
+    <label><input type="radio" name="q67"> Base</label><br>
+    <label><input type="radio" name="q67"> Encode</label><br>
+    <label><input type="radio" name="q67"> Decode</label><br>
+</div>
+
+<!-- Q68 -->
+<div class="question">
+    <h3>68. The type of memory that can be erased by exposure to ultraviolet light is called:</h3>
+    <label><input type="radio" name="q68"> PROM</label><br>
+    <label><input type="radio" name="q68"> EPROM</label><br>
+    <label><input type="radio" name="q68"> Flash Memory</label><br>
+    <label><input type="radio" name="q68"> ROM</label><br>
+</div>
+
+<!-- Q69 -->
+<div class="question">
+    <h3>69. Which technique is best suited for bank cheques?</h3>
+    <label><input type="radio" name="q69"> OCR</label><br>
+    <label><input type="radio" name="q69"> OMR</label><br>
+    <label><input type="radio" name="q69"> BAR Code</label><br>
+    <label><input type="radio" name="q69"> MICR</label><br>
+</div>
+
+<!-- Q70 -->
+<div class="question">
+    <h3>70. The octal equivalent of hexadecimal number 4DF is:</h3>
+    <label><input type="radio" name="q70"> 1736</label><br>
+    <label><input type="radio" name="q70"> 3176</label><br>
+    <label><input type="radio" name="q70"> 2337</label><br>
+    <label><input type="radio" name="q70"> 1037</label><br>
+</div>
+<!-- Q71 -->
+<div class="question">
+    <h3>71. One byte can be used to encode any integer between 0 and:</h3>
+    <label><input type="radio" name="q71"> 16</label><br>
+    <label><input type="radio" name="q71"> 128</label><br>
+    <label><input type="radio" name="q71"> 256</label><br>
+    <label><input type="radio" name="q71"> 255</label><br>
+</div>
+
+<!-- Q72 -->
+<div class="question">
+    <h3>72. A group of four bits is called:</h3>
+    <label><input type="radio" name="q72"> Byte</label><br>
+    <label><input type="radio" name="q72"> Nibble</label><br>
+    <label><input type="radio" name="q72"> KB</label><br>
+    <label><input type="radio" name="q72"> MB</label><br>
+</div>
+
+<!-- Q73 -->
+<div class="question">
+    <h3>73. Two’s complement of 110010 is:</h3>
+    <label><input type="radio" name="q73"> 001101</label><br>
+    <label><input type="radio" name="q73"> 001111</label><br>
+    <label><input type="radio" name="q73"> 000111</label><br>
+    <label><input type="radio" name="q73"> 001110</label><br>
+</div>
+
+<!-- Q74 -->
+<div class="question">
+    <h3>74. Addition of 100111 and 110111 is:</h3>
+    <label><input type="radio" name="q74"> 1000010</label><br>
+    <label><input type="radio" name="q74"> 1000110</label><br>
+    <label><input type="radio" name="q74"> 110011</label><br>
+    <label><input type="radio" name="q74"> 1000111</label><br>
+</div>
+
+<!-- Q75 -->
+<div class="question">
+    <h3>75. 18₁₀ − 4₁₀ =:</h3>
+    <label><input type="radio" name="q75"> 1110</label><br>
+    <label><input type="radio" name="q75"> 1010</label><br>
+    <label><input type="radio" name="q75"> 1011</label><br>
+    <label><input type="radio" name="q75"> 1000</label><br>
+</div>
+
+<!-- Q76 -->
+<div class="question">
+    <h3>76. Division of 100011 by 101 is:</h3>
+    <label><input type="radio" name="q76"> 110</label><br>
+    <label><input type="radio" name="q76"> 011</label><br>
+    <label><input type="radio" name="q76"> 111</label><br>
+    <label><input type="radio" name="q76"> 101</label><br>
+</div>
+
+<!-- Q77 -->
+<div class="question">
+    <h3>77. The graphical symbol on the desktop to represent an application is called:</h3>
+    <label><input type="radio" name="q77"> Wallpaper</label><br>
+    <label><input type="radio" name="q77"> Icon</label><br>
+    <label><input type="radio" name="q77"> Desktop image</label><br>
+    <label><input type="radio" name="q77"> Screen saver</label><br>
+</div>
+
+<!-- Q78 -->
+<div class="question">
+    <h3>78. The Operating System that allows only one program to run at a time is:</h3>
+    <label><input type="radio" name="q78"> Embedded</label><br>
+    <label><input type="radio" name="q78"> Real-Time</label><br>
+    <label><input type="radio" name="q78"> Batch Processing</label><br>
+    <label><input type="radio" name="q78"> Multi-tasking</label><br>
+</div>
+
+<!-- Q79 -->
+<div class="question">
+    <h3>79. The primary goal of time-sharing Operating System is:</h3>
+    <label><input type="radio" name="q79"> to maximize the user response time</label><br>
+    <label><input type="radio" name="q79"> to minimize the CPU usage</label><br>
+    <label><input type="radio" name="q79"> to maximize the memory usage</label><br>
+    <label><input type="radio" name="q79"> to minimize the throughput</label><br>
+</div>
+
+<!-- Q80 -->
+<div class="question">
+    <h3>80. The Operating System that is self-contained in a device and resident in ROM is called:</h3>
+    <label><input type="radio" name="q80"> Batch Processing System</label><br>
+    <label><input type="radio" name="q80"> Real-time Operating System</label><br>
+    <label><input type="radio" name="q80"> Embedded Operating System</label><br>
+    <label><input type="radio" name="q80"> Multiprocessing Operating System</label><br>
+</div>
+<!-- Q80 -->
+<div class="question">
+    <h3>80. The Operating System that is self-contained in a device and resident in ROM is called as ———.</h3>
+    <label><input type="radio" name="q80"> Batch Processing System</label><br>
+    <label><input type="radio" name="q80"> Real-time Operating System</label><br>
+    <label><input type="radio" name="q80"> Embedded Operating System</label><br>
+    <label><input type="radio" name="q80"> Multiprocessing Operating System</label><br>
+</div>
+
+<!-- Q81 -->
+<div class="question">
+    <h3>81. ‘World Beneath His Feet’ is a biography of</h3>
+    <label><input type="radio" name="q81"> Sachin Tendulkar</label><br>
+    <label><input type="radio" name="q81"> Ajit Wadekar</label><br>
+    <label><input type="radio" name="q81"> Nawab Pataudi</label><br>
+    <label><input type="radio" name="q81"> Leander Paes</label><br>
+</div>
+
+<!-- Q82 -->
+<div class="question">
+    <h3>82. Under the leadership of which Prime Minister did India conduct its first Nuclear Test in Pokhran, Rajasthan with the code name ‘Smiling Buddha’?</h3>
+    <label><input type="radio" name="q82"> Jawaharlal Nehru</label><br>
+    <label><input type="radio" name="q82"> L. K. Gujral</label><br>
+    <label><input type="radio" name="q82"> Indira Gandhi</label><br>
+    <label><input type="radio" name="q82"> Atal Bihari Vajpayee</label><br>
+</div>
+
+<!-- Q83 -->
+<div class="question">
+    <h3>83. Match the following:</h3>
+    <p>List-I (Books) &nbsp;&nbsp;&nbsp; List-II (Author)</p>
+    <p>(a) Crystallising Public Opinion &nbsp;&nbsp; (i) Sandra Oliver</p>
+    <p>(b) The Power of Corporate Communication &nbsp;&nbsp; (ii) Edward L. Bernays</p>
+    <p>(c) Effective Public Relations &nbsp;&nbsp; (iii) Scott M. Cutlip</p>
+    <p>(d) Public Relation Strategies &nbsp;&nbsp; (iv) Paul A. Argentina</p>
+    <label><input type="radio" name="q83"> a-i, b-iii, c-ii, d-iv</label><br>
+    <label><input type="radio" name="q83"> a-iii, b-ii, c-i, d-iv</label><br>
+    <label><input type="radio" name="q83"> a-ii, b-iv, c-iii, d-i</label><br>
+    <label><input type="radio" name="q83"> a-i, b-iv, c-ii, d-iii</label><br>
+</div>
+
+<!-- Q84 -->
+<div class="question">
+    <h3>84. Given below are two statements:</h3>
+    <p>Statement I: Classical smog is formed when oxides of nitrogen combine with particulate matter, especially in summer season.</p>
+    <p>Statement II: Classical smog reduces atmospheric visibility to a great extent.</p>
+    <label><input type="radio" name="q84"> Both Statement I and Statement II are true</label><br>
+    <label><input type="radio" name="q84"> Both Statement I and Statement II are false</label><br>
+    <label><input type="radio" name="q84"> Statement I is true and Statement II is false</label><br>
+    <label><input type="radio" name="q84"> Statement I is false but Statement II is true</label><br>
+</div>
+
+<!-- Q85 -->
+<div class="question">
+    <h3>85. Consider the following pairs:</h3>
+    <p>Place of pilgrimage — Location</p>
+    <p>(a) Srisailam — Nallamalla Hills</p>
+    <p>(b) Omkareshwar — Satmala Hills</p>
+    <p>(c) Pushkar — Chamundi Hills</p>
+    <label><input type="radio" name="q85"> a only</label><br>
+    <label><input type="radio" name="q85"> b and c only</label><br>
+    <label><input type="radio" name="q85"> a and c only</label><br>
+    <label><input type="radio" name="q85"> a, b and c</label><br>
+</div>
+
+<!-- Q86 -->
+<div class="question">
+    <h3>86. In the context of intercultural communication, what is ‘ethnocentrism’?</h3>
+    <label><input type="radio" name="q86"> The tendency to understand and respect all cultures</label><br>
+    <label><input type="radio" name="q86"> The belief in the superiority of one’s own culture</label><br>
+    <label><input type="radio" name="q86"> The ability to communicate effectively across culture</label><br>
+    <label><input type="radio" name="q86"> The practice of adopting multiple cultural norms</label><br>
+</div>
+
+<!-- Q87 -->
+<div class="question">
+    <h3>87. Headquarters of ‘World Anti Doping Agency’ is located at</h3>
+    <label><input type="radio" name="q87"> Montreal, Canada</label><br>
+    <label><input type="radio" name="q87"> Cape Town, South Africa</label><br>
+    <label><input type="radio" name="q87"> Montevideo, Uruguay</label><br>
+    <label><input type="radio" name="q87"> Tokyo, Japan</label><br>
+</div>
+
+<!-- Q88 -->
+<div class="question">
+    <h3>88. The Kyoto Protocol introduced three flexible mechanisms. Which is NOT one?</h3>
+    <label><input type="radio" name="q88"> Joint Implementation</label><br>
+    <label><input type="radio" name="q88"> Carbon Capture and Storage</label><br>
+    <label><input type="radio" name="q88"> Clean Development Mechanism</label><br>
+    <label><input type="radio" name="q88"> Emissions Trading</label><br>
+</div>
+
+<!-- Q89 -->
+<div class="question">
+    <h3>89. Jamnalal Bajaj Award honours individuals for contributions in</h3>
+    <label><input type="radio" name="q89"> Rural Housing</label><br>
+    <label><input type="radio" name="q89"> Rural Electrification</label><br>
+    <label><input type="radio" name="q89"> Urban Housing</label><br>
+    <label><input type="radio" name="q89"> Urban Transport</label><br>
+</div>
+
+<!-- Q90 -->
+<div class="question">
+    <h3>90. Identify the incorrect statement about the Tashkent Declaration:</h3>
+    <label><input type="radio" name="q90"> Signed on 10 Jan 1966 after Indo-Pak war 1965</label><br>
+    <label><input type="radio" name="q90"> Signed by Indira Gandhi and Ayub Khan</label><br>
+    <label><input type="radio" name="q90"> Meeting held in Tashkent (USSR)</label><br>
+    <label><input type="radio" name="q90"> Held under Indo-Soviet Treaty of Peace</label><br>
+</div>
+<!-- Q91 -->
+<div class="question">
+    <h3>91. How many of the following statements are correct? (Rooftop Solar Initiative)</h3>
+    <p>A. Largest rooftop solar initiative targeting 1 crore households by 2027</p>
+    <p>B. Aims to provide free electricity</p>
+    <p>C. Provides interest-free loans up to 5 kW systems</p>
+    <p>D. Helps reduce carbon emissions</p>
+    <label><input type="radio" name="q91"> All of them are correct</label><br>
+    <label><input type="radio" name="q91"> Only 2 statements are correct</label><br>
+    <label><input type="radio" name="q91"> Only 3 statements are correct</label><br>
+    <label><input type="radio" name="q91"> Only 1 statement is correct</label><br>
+</div>
+
+<!-- Q92 -->
+<div class="question">
+    <h3>92. How many statements are correct? (Bharat 6G Alliance)</h3>
+    <p>A. Make India global supplier of 5G/6G solutions</p>
+    <p>B. Deploy 6G by 2030</p>
+    <p>C. Build global alliances</p>
+    <p>D. Contribute to global standards</p>
+    <label><input type="radio" name="q92"> All of them are correct</label><br>
+    <label><input type="radio" name="q92"> Only 2 statements are correct</label><br>
+    <label><input type="radio" name="q92"> Only 3 statements are correct</label><br>
+    <label><input type="radio" name="q92"> Only 1 statement is correct</label><br>
+</div>
+
+<!-- Q93 -->
+<div class="question">
+    <h3>93. How many statements are correct? (Coercive Actions Ordinance 2025)</h3>
+    <p>A. Protects vulnerable borrowers</p>
+    <p>B. Does not apply to banks/NBFC</p>
+    <p>C. Registration within 90 days</p>
+    <p>D. Ombudsperson for disputes</p>
+    <label><input type="radio" name="q93"> Only 3 statements are correct</label><br>
+    <label><input type="radio" name="q93"> Only 2 statements are correct</label><br>
+    <label><input type="radio" name="q93"> Only 1 statement is correct</label><br>
+    <label><input type="radio" name="q93"> All of them are correct</label><br>
+</div>
+
+<!-- Q94 -->
+<div class="question">
+    <h3>94. Which state has richest marine biodiversity (coral reef, sea grass)?</h3>
+    <label><input type="radio" name="q94"> Tamil Nadu</label><br>
+    <label><input type="radio" name="q94"> West Bengal</label><br>
+    <label><input type="radio" name="q94"> Karnataka</label><br>
+    <label><input type="radio" name="q94"> Gujarat</label><br>
+</div>
+
+<!-- Q95 -->
+<div class="question">
+    <h3>95. How many statements are correct? (NCMM)</h3>
+    <p>A. Under Atmanirbhar Bharat</p>
+    <p>B. For critical minerals</p>
+    <p>C. Covers full value chain</p>
+    <p>D. Encourages foreign asset acquisition</p>
+    <label><input type="radio" name="q95"> All of them are correct</label><br>
+    <label><input type="radio" name="q95"> Only 3 statements are correct</label><br>
+    <label><input type="radio" name="q95"> Only 2 statements are correct</label><br>
+    <label><input type="radio" name="q95"> Only 1 statement is correct</label><br>
+</div>
+
+<!-- Q96 -->
+<div class="question">
+    <h3>96. Which statements are correct? (International trade of India)</h3>
+    <label><input type="radio" name="q96"> a and b only</label><br>
+    <label><input type="radio" name="q96"> b and d only</label><br>
+    <label><input type="radio" name="q96"> c and d only</label><br>
+    <label><input type="radio" name="q96"> a, c and d only</label><br>
+</div>
+
+<!-- Q97 -->
+<div class="question">
+    <h3>97. Flamingo Festival is celebrated in which state?</h3>
+    <label><input type="radio" name="q97"> Rajasthan</label><br>
+    <label><input type="radio" name="q97"> Manipur</label><br>
+    <label><input type="radio" name="q97"> Andhra Pradesh</label><br>
+    <label><input type="radio" name="q97"> Assam</label><br>
+</div>
+
+<!-- Q98 -->
+<div class="question">
+    <h3>98. Correct chronological order:</h3>
+    <p>a. Pratiharas (Bhoja)</p>
+    <p>b. Pallava (Mahendravarma-I)</p>
+    <p>c. Chola (Parantaka-I)</p>
+    <label><input type="radio" name="q98"> b- a- c</label><br>
+    <label><input type="radio" name="q98"> c- a- b</label><br>
+    <label><input type="radio" name="q98"> c- b- a</label><br>
+    <label><input type="radio" name="q98"> b- c- a</label><br>
+</div>
+
+<!-- Q99 -->
+<div class="question">
+    <h3>99. Assertion–Reason (River pollution)</h3>
+    <label><input type="radio" name="q99"> Both true and correct explanation</label><br>
+    <label><input type="radio" name="q99"> Both true but not explanation</label><br>
+    <label><input type="radio" name="q99"> A true but R false</label><br>
+    <label><input type="radio" name="q99"> A false but R true</label><br>
+</div>
+
+<!-- Q100 -->
+<div class="question">
+    <h3>100. Assertion–Reason (Fundamental Rights)</h3>
+    <label><input type="radio" name="q100"> Both are true</label><br>
+    <label><input type="radio" name="q100"> Both true but not explanation</label><br>
+    <label><input type="radio" name="q100"> A true but R false</label><br>
+    <label><input type="radio" name="q100"> A false but R true</label><br>
+</div>
+</div>
+</form>
+
+<button onclick="submitTest()">Submit Test</button>
+
+<div class="result" id="result"></div>
+
+<script>
+
+// ================= TIMER =================
+let time = 7200; // 2 hours
+
+let timerInterval = setInterval(()=>{
+    let h = Math.floor(time/3600);
+    let m = Math.floor((time%3600)/60);
+    let s = time%60;
+
+    document.getElementById("timer").innerHTML =
+    `${h}:${m<10?'0'+m:m}:${s<10?'0'+s:s}`;
+
+    time--;
+
+    // ⛔ Auto submit when time ends
+    if(time < 0){
+        clearInterval(timerInterval);
+        submitTest();
+    }
+
+},1000);
+
+// ================= ANSWERS =================
+const answers = [
+0,2,3,1,0,2,3,1,3,2,
+2,1,3,0,3,3,3,0,1,1,
+1,3,3,1,1,2,1,2,0,0,
+2,2,1,0,2,1,0,1,1,2,
+0,2,0,3,2,2,1,0,2,1,
+0,1,3,1,2,3,2,3,1,0,
+2,1,2,0,1,3,1,3,3,1,
+3,1,3,0,3,0,1,2,3,2,
+3,2,2,3,0,1,0,1,0,1,
+0,0,0,3,0,3,2,0,0,2
+];
+
+// ================= SUBMIT FUNCTION =================
+function submitTest(){
+
+    let score = 0;
+
+    for(let i=1;i<=answers.length;i++){
+        let selected = document.querySelector(`input[name="q${i}"]:checked`);
+
+        if(selected && parseInt(selected.value) === answers[i-1]){
+            score++;
+        }
+    }
+
+    document.getElementById("result").innerHTML =
+    `Your Score: ${score} / ${answers.length}`;
+
+    window.scrollTo(0,document.body.scrollHeight);
+}
+
+</script>
+
+</body>
+</html>

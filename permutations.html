@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Permutations and Combinations</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#c623b5,#c71caa);
+color:white;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2{
+margin-top:20px;
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:10px;
+line-height:1.6;
+}
+
+.formula{
+background:rgba(255,255,255,0.15);
+padding:10px;
+border-radius:8px;
+margin:10px 0;
+font-weight:bold;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:15px;
+}
+
+td, th{
+border:1px solid rgba(255,255,255,0.3);
+padding:10px;
+text-align:left;
+}
+
+.exercise{
+margin-top:30px;
+}
+
+.question{
+background:rgba(255,255,255,0.15);
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Permutations and Combinations</h1>
+
+<div class="container">
+
+<h2>Introduction</h2>
+
+<p>
+Permutation and Combination are fundamental concepts used for selecting items from a group.
+</p>
+
+<p>
+<b>Permutation:</b> Arrangement where order matters.<br>
+<b>Combination:</b> Selection where order does not matter.
+</p>
+
+
+
+<h2>Permutation</h2>
+
+<p>
+Permutation is the arrangement of items where order is important.
+</p>
+
+<div class="formula">
+nPr = n! / (n - r)!
+</div>
+
+<p>
+Example: For A, B → AB and BA are different permutations.
+</p>
+
+
+
+<h2>Explanation</h2>
+
+<p>
+Permutation means selecting and arranging r items from n distinct items.
+</p>
+
+<div class="formula">
+n(n−1)(n−2)...(n−r+1)
+</div>
+
+
+
+<h2>Combination</h2>
+
+<p>
+Combination is selecting items where order does not matter.
+</p>
+
+<div class="formula">
+nCr = n! / (r! (n - r)!)
+</div>
+
+<p>
+Example: AB and BA are same in combination.
+</p>
+
+
+
+<h2>Important Property</h2>
+
+<div class="formula">
+nCr = nC(n - r)
+</div>
+
+
+<h2>Relation between Permutation and Combination</h2>
+
+<div class="formula">
+nCr = nPr / r!
+</div>
+
+
+
+<h2>Derivation of Permutation</h2>
+
+<div class="formula">
+P(n, r) = n! / (n - r)!
+</div>
+
+
+
+<h2>Derivation of Combination</h2>
+
+<div class="formula">
+C(n, r) = n! / (r! (n - r)!)
+</div>
+
+
+
+<h2>Permutation vs Combination</h2>
+
+<table>
+<tr>
+<th>Permutation</th>
+<th>Combination</th>
+</tr>
+
+<tr>
+<td>Order matters</td>
+<td>Order does not matter</td>
+</tr>
+
+<tr>
+<td>AB ≠ BA</td>
+<td>AB = BA</td>
+</tr>
+
+<tr>
+<td>nPr = n!/(n-r)!</td>
+<td>nCr = n!/(r!(n-r)!)</td>
+</tr>
+
+<tr>
+<td>Used for arrangements</td>
+<td>Used for selections</td>
+</tr>
+
+</table>
+
+
+
+<div class="exercise">
+
+<h2>Practice Questions</h2>
+
+<!-- Questions will be added here -->
+
+<div class="question">
+<p><b>1. In how many ways can 4 people be seated in a row?</b></p>
+<p>(a) 16</p>
+<p>(b) 24 ✅</p>
+<p>(c) 4</p>
+<p>(d) 8</p>
+</div>
+
+<div class="question">
+<p><b>2. Committee of 3 from 8 people:</b></p>
+<p>(a) 336</p>
+<p>(b) 56 ✅</p>
+<p>(c) 24</p>
+<p>(d) 112</p>
+</div>
+
+<div class="question">
+<p><b>3. Value of n!/(n−1)! :</b></p>
+<p>(a) 1</p>
+<p>(b) n ✅</p>
+<p>(c) n−1</p>
+<p>(d) 0</p>
+</div>
+
+<div class="question">
+<p><b>4. 3-letter words from LOGARITHMS:</b></p>
+<p>(a) 720 ✅</p>
+<p>(b) 120</p>
+<p>(c) 1000</p>
+<p>(d) 5040</p>
+</div>
+
+<div class="question">
+<p><b>5. 6 people around circular table:</b></p>
+<p>(a) 720</p>
+<p>(b) 120 ✅</p>
+<p>(c) 36</p>
+<p>(d) 60</p>
+</div>
+
+<div class="question">
+<p><b>6. Arrangements of APPLE:</b></p>
+<p>(a) 120</p>
+<p>(b) 60 ✅</p>
+<p>(c) 24</p>
+<p>(d) 10</p>
+</div>
+
+<div class="question">
+<p><b>7. If nC10 = nC8, find n:</b></p>
+<p>(a) 10</p>
+<p>(b) 18 ✅</p>
+<p>(c) 80</p>
+<p>(d) 2</p>
+</div>
+
+<div class="question">
+<p><b>8. Diagonals in 10-sided polygon:</b></p>
+<p>(a) 45</p>
+<p>(b) 35 ✅</p>
+<p>(c) 90</p>
+<p>(d) 20</p>
+</div>
+
+<div class="question">
+<p><b>9. Value of 0!:</b></p>
+<p>(a) 0</p>
+<p>(b) 1 ✅</p>
+<p>(c) Undefined</p>
+<p>(d) Infinity</p>
+</div>
+
+<div class="question">
+<p><b>10. Choose 2 black balls from 6:</b></p>
+<p>(a) 15 ✅</p>
+<p>(b) 30</p>
+<p>(c) 45</p>
+<p>(d) 12</p>
+</div>
+
+<div class="question">
+<p><b>11. Correct relation:</b></p>
+<p>(a) nPr = nCr</p>
+<p>(b) nPr = r! × nCr ✅</p>
+<p>(c) nCr = r! × nPr</p>
+<p>(d) nPr = nCr / r!</p>
+</div>
+
+<div class="question">
+<p><b>12. Arrange JUDGE (vowels together):</b></p>
+<p>(a) 120</p>
+<p>(b) 48 ✅</p>
+<p>(c) 24</p>
+<p>(d) 12</p>
+</div>
+
+<div class="question">
+<p><b>13. 5 shirts & 3 pants outfits:</b></p>
+<p>(a) 8</p>
+<p>(b) 15 ✅</p>
+<p>(c) 2</p>
+<p>(d) 25</p>
+</div>
+
+<div class="question">
+<p><b>14. Arranging n distinct objects:</b></p>
+<p>(a) n²</p>
+<p>(b) n! ✅</p>
+<p>(c) n(n−1)</p>
+<p>(d) 2ⁿ</p>
+</div>
+
+<div class="question">
+<p><b>15. Select 11 from 15 players:</b></p>
+<p>(a) 1365 ✅</p>
+<p>(b) 15</p>
+<p>(c) 32760</p>
+<p>(d) 165</p>
+</div>
+
+<div class="question">
+<p><b>16. 4-digit numbers using 6 digits (repetition allowed):</b></p>
+<p>(a) 360</p>
+<p>(b) 1296 ✅</p>
+<p>(c) 4096</p>
+<p>(d) 24</p>
+</div>
+
+<div class="question">
+<p><b>17. 5 people, 2 always together:</b></p>
+<p>(a) 120</p>
+<p>(b) 48 ✅</p>
+<p>(c) 24</p>
+<p>(d) 60</p>
+</div>
+
+<div class="question">
+<p><b>18. Value of 10C2:</b></p>
+<p>(a) 20</p>
+<p>(b) 45 ✅</p>
+<p>(c) 90</p>
+<p>(d) 100</p>
+</div>
+
+<div class="question">
+<p><b>19. Arrangements of MATH:</b></p>
+<p>(a) 4</p>
+<p>(b) 24 ✅</p>
+<p>(c) 12</p>
+<p>(d) 16</p>
+</div>
+
+<div class="question">
+<p><b>20. nCr is equal to:</b></p>
+<p>(a) nC(n−r) ✅</p>
+<p>(b) nPr / n!</p>
+<p>(c) n! / r!</p>
+<p>(d) nC(r−1)</p>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>

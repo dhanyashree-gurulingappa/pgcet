@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPU Information</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: linear-gradient(to right, #2e0854, #6a0dad);
+        color: white;
+    }
+    header {
+        background: #4b0082;
+        padding: 20px;
+        text-align: center;
+        font-size: 28px;
+        font-weight: bold;
+    }
+    .container {
+        padding: 20px;
+    }
+    h2 {
+        color: #e0b3ff;
+        border-bottom: 2px solid #e0b3ff;
+        padding-bottom: 5px;
+    }
+    p {
+        line-height: 1.6;
+    }
+    ul {
+        margin-left: 20px;
+    }
+    .card {
+        background: rgba(255,255,255,0.1);
+        padding: 15px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+</style>
+</head>
+<body>
+<header>
+Central Processing Unit (CPU)
+</header>
+<div class="container">
+
+<div class="card">
+<h2>Overview</h2>
+<p>A central processing unit (CPU) is the primary functional component of a computer. It runs operating systems and applications and manages various operations.</p>
+<p>A CPU is, essentially, the active brain of the computer. The CPU is the invisible manager inside the computer where data input is transformed into information output. It stores and executes program instructions through its vast networks of circuitry.</p>
+<p>Like the human brain, the CPU can multitask. This means it is also the part of the computer that simultaneously regulates the computer’s internal functions, oversees power consumption, allocates computing resources and interfaces with various apps, programs and networks.</p>
+<p>If still unconvinced about how critically important CPUs are to computing, consider this: The CPU is the one part that’s found in every computer, regardless of that computer’s size or use. If you’re reading this on a smartphone or laptop or PC, you’re using a CPU at this very moment.</p>
+</div>
+
+<div class="card">
+<h2>Guiding Concepts: Data Storage and Memory</h2>
+<p>Before discussing the unique parts of a CPU and how they interact, it’s important to first become familiar with two essential concepts that drive computing: data storage and memory.</p>
+<ul>
+<li><b>Primary Storage:</b> RAM, used for temporary data.</li>
+<li><b>Secondary Storage:</b> Hard drives, used for permanent data.</li>
+</ul>
+<p>Data storage refers to the act of retaining information so it can be easily accessed later or even kept in perpetuity. Computers rely upon two types of storage, classified as either primary storage or secondary storage. Primary storage (which is also known as main memory, or just “the main”) contains operating instructions or data retrieval. The CPU routinely engages with the primary storage to get access to such data.</p>
+
+<p>MEMORY:Memory is an allocation of computer files from which specific operating instructions or other forms of digital information can be extracted and utilized. Memory usually takes the form of short-term storage for the files most often accessed during recent computer use. When a piece of data first enters an operating system (OS), it’s placed within that OS’s random-access memory (RAM).
+Here again, the CPU resembles the human brain in that both experience short-term memory and long-term memory. A CPU’s standard operating memory only stores RAM data “in the moment”, similar to a person’s short-term memory, before periodically purging it from the computer’s cache memory.</p>
+
+<p>Secondary storage is akin to long-term memory in humans and involves the permanent or long-term retention of data by archiving it on secondary storage devices, such as hard drives. Output devices like hard drives offer permanent storage. Permanent storage involves read only memory (ROM), which means data can be accessed but can’t be acted upon or altered.</p>
+</div>
+
+<div class="card">
+<h2>Components of CPU</h2>
+<ul>
+<li><b>Control Unit:</b>The control unit of the CPU houses circuitry that guides the computer system through a system of electrical pulses and notifies it to execute high-level computer instructions. But despite its name, the control unit itself doesn’t control individual apps or programs; instead, it assigns those tasks as a human manager assigns particular jobs to different workers.
+</li></ul><br>
+
+<li><b>Arithmetic/logic unit:</b>The arithmetic/logic unit (ALU) handles all arithmetic operations and logical operations. Its math functionality is based on four types of operations (addition, subtraction, multiplication and division). Logical operations typically involve some type of comparison (such as of letters, numbers or special characters) that’s tied to a particular computer action.
+</li></br>
+
+<li><b>Memory Unit:</b>The memory unit handles several key functions related to memory usage, from managing the data flow that occurs between RAM and the CPU to overseeing the important work of the cache memory. Memory units contain all types of data and instructions needed for data processing and offer memory-protection safeguards.
+</li></br>
+
+<li><b>Cache:</b>Memory speed is a critical aspect of how CPUs run, and yet, ironically, the CPU does not actually access RAM. Instead, modern CPUs have one or multiple layers of cache that routinely handle such tasks (at speeds faster than RAM can achieve) due to the cache’s advantageous position on the CPU’s processor chip.
+</li></br>
+
+<li><b>Registers:</b> For immediate and constant data needs that must be satisfied quickly to ensure smooth operation (so the CPU can efficiently carry out its various data-processing instructions), the CPU uses registers, which are a form of permanent memory. By building registers into the CPU itself, those registers’ data can be accessed the millisecond it’s needed.
+</li></br>
+
+<li><b>Clock:</b> It’s essential that the complicated circuitry within a CPU works together in a highly synchronized manner. The CPU’s clock manages this process by issuing electrical pulses at regular intervals, which coordinate with various computer components. The rate at which those pulses are delivered is referred to as clock speed, measured in Hertz (Hz) or megahertz (MHz).
+</li></br>
+
+<li><b>Instruction register and pointer:</b>When an instruction set is being carried out by the CPU, the instruction pointer shows the location of the next instruction to be executed by the CPU. Once the current instruction has been accomplished, the next information pops into the instruction register and a new instruction will be spotlighted within the instruction pointer.
+</li></br>
+
+<li><b>Buses:</b> A computer bus has a very singular role within most computers, ensuring proper data transfer and data flow between the computing components inside a computer system. The width of a bus describes the number of how many bits the bus transfers in parallel. Buses provide a way for computers to link CPUs to on-board memory and serve other purposes.
+</li></br>
+
+</ul>
+</div>
+
+<div class="card">
+<h2>How CPU Works</h2>
+<p>CPU functionality is handled by the control unit, with synchronization assistance provided by the computer clock. CPU work occurs according to an established cycle, known as the CPU instruction cycle, that calls for a certain number of repetitions of the following basic computing instructions, as permitted by that computer’s processing power:</p><ul>
+<li><b>Fetch:</b> Fetches occur anytime data is retrieved from memory.</li>
+<li><b>Decode:</b>The decoder within the CPU translates binary instructions into electrical signals that engage other parts of the CPU.
+</li>
+<li><b>Execute:</b>Execution occurs when computers interpret and carry out a computer program’s set of instructions.
+</li>
+</ul>
+</div>
+
+
+
+<div class="card">
+<h2>Microprocessor</h2>
+<p>UNIVAC was a revelation for its day, despite its inadequacies and enormous size. Then came a stage when smaller motherboards were created and used some variety of computer chips. This eventually led to the development of the chipset, a single chip with multiple usages. And by now, modern CPUs have been miniaturized so well that the CPU, all of it, is housed within a small integrated circuit chip, known as a microprocessor.</p>
+<p>Microprocessors are designated by the number of cores they support. A CPU core is the “brain within the brain,” serving as the physical processing unit within a CPU. Microprocessors can contain multiple processors. Meanwhile, a physical core is a CPU built into a chip, but which only occupies one socket, thus enabling other physical cores to tap into the same computing environment.</p>
+<p>It’s worth noting that the term “microprocessor” should not be confused with “microcontroller.” A microcontroller is a very small computer that exists on a single integrated circuit. Microcontrollers typically contain at least one CPU, along with related memory and programmable I/O data.</p>
+<ul>
+<li><b>Single-core Processors:</b>Single-core processors contain a single processing unit. They are typically marked by slower performance, run on a single thread and perform the CPU instruction cycle one at a time.</li>
+<li><b>Dual-core Processors:</b>Dual-core processors are equipped with two processing units contained within one integrated circuit. Both cores run at the same time, effectively doubling performance rates.
+</li>
+<li><b>Quad-core Processors:</b> Quad-core processors contain four processing units within a single integrated circuit. All cores run simultaneously, quadrupling their performance rates.
+</li>
+<li><b>Multi-core Processors:</b>Multi-core processors are integrated circuits equipped with at least two processor cores, so they can deliver supreme performance while using less energy.
+</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Threads</h2>
+<p>Threads can be thought of as virtual sequences of instructions that are issued to a CPU. Primarily, they’re a way to divide workloads and share those responsibilities among different processors.</p>
+<p>Two related terms are multithreading and hyper-threading. In the former, tasks are split into distinct threads and run in parallel. Hyper-threading helps achieve even greater performance benefits because processors are used to carry out two threads at the same time.</p>
+</div>
+
+<div class="card">
+<h2>GPU</h2>
+<p>Graphics processing units (GPUs) are made for the acceleration and enhancement of computer graphics and processed images. The GPU exists as a special electronic circuit that can be used on motherboards, as well as in PCs and game consoles.</p>
+<ul>
+<li><b>Advanced Micro Devices (AMD):</b>AMD has manufactured Ryzen microprocessors since its 2017 founding. Notable AMD Ryzen products (e.g., Ryzen 7, Ryzen 9) have been prized by video gamers for dependably delivering high-speed game action, while the Ryzen 5 1600 processor has scored well with those working in software development.</li>
+<li><b>Qualcomm:</b>In terms of sheer manufacturing, Qualcomm presently leads a crowded pack of vendors all working in the CPU space. As of May 2024, samples of computer click rates suggested that Qualcomm had an impressive 37.4% click share, more than twice the share of its nearest rival.</li>
+<li><b>Arm: </b>This is a marketplace where speed is a driving virtue. And although Arm doesn’t actually make microprocessors, it offers a way to license and use its chip technology, so third-party companies can ensure they benefit from the blazingly fast processing times that Arm-designed microprocessors offer.</li>
+<li>Intel:<b></b>Intel has been a leading name in computer chip production for decades, having begun producing chips in 1975. Processors like the Intel Core i5 (introduced in 2009) have shown perfect compatibility with programs that require more processing power, such as video editing programs and software development programs.</li>
+</div>
+
+
+
+</div>
+</body>
+</html>

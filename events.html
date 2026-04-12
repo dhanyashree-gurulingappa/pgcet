@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dependent and Independent Events</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0d522b,#0d581d);
+color:white;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2{
+margin-top:20px;
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:10px;
+line-height:1.6;
+}
+
+ul{
+margin-left:20px;
+margin-bottom:10px;
+}
+
+.formula{
+background:rgba(255,255,255,0.15);
+padding:10px;
+border-radius:8px;
+margin:10px 0;
+font-weight:bold;
+}
+
+.exercise{
+margin-top:30px;
+}
+
+.question{
+background:rgba(255,255,255,0.15);
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Dependent and Independent Events</h1>
+
+<div class="container">
+
+<h2>Introduction</h2>
+
+<p>
+In probability, an event is a set of outcomes from a random experiment.
+</p>
+
+<p>
+Example: Tossing a coin → Sample space = {Head, Tail}
+</p>
+
+<ul>
+<li>Getting Head → {H}</li>
+<li>Getting Tail → {T}</li>
+</ul>
+
+
+
+<h2>Dependent Events</h2>
+
+<p>
+Dependent events are events where the outcome of one affects the probability of another.
+</p>
+
+<div class="formula">
+P(A ∩ B) = P(A) × P(B|A)
+</div>
+
+<h3>Example</h3>
+<p>
+Drawing cards without replacement. Each draw changes probability.
+</p>
+
+
+
+<h2>Independent Events</h2>
+
+<p>
+Independent events are events where one does not affect the other.
+</p>
+
+<div class="formula">
+P(A ∩ B) = P(A) × P(B)
+</div>
+
+<h3>Examples</h3>
+
+<ul>
+<li>Tossing a coin</li>
+<li>Rolling a dice</li>
+<li>Coin + Dice together</li>
+</ul>
+
+
+
+<h2>Important Concept</h2>
+
+<div class="formula">
+A and B are independent if P(A ∩ B) = P(A) × P(B)
+</div>
+
+
+
+<h2>Difference</h2>
+
+<ul>
+<li><b>Independent:</b> No effect between events</li>
+<li><b>Dependent:</b> One event affects another</li>
+</ul>
+
+
+
+<div class="exercise">
+
+<h2>Practice Questions</h2>
+
+<div class="question">
+<p><b>1. Probability of getting Head and Tail in 2 tosses</b></p>
+<p>(a) 1/4</p>
+<p>(b) 1/2 ✅</p>
+<p>(c) 3/4</p>
+<p>(d) 1</p>
+</div>
+
+<div class="question">
+<p><b>2. Two dice thrown. P(both even)</b></p>
+<p>(a) 1/4 ✅</p>
+<p>(b) 1/3</p>
+<p>(c) 1/6</p>
+<p>(d) 1/2</p>
+</div>
+
+<div class="question">
+<p><b>3. Events A & B independent, P(A)=1/2, P(B)=1/3. Find P(A∩B)</b></p>
+<p>(a) 1/5</p>
+<p>(b) 1/6 ✅</p>
+<p>(c) 1/2</p>
+<p>(d) 1/3</p>
+</div>
+
+<div class="question">
+<p><b>4. Cards drawn without replacement → type?</b></p>
+<p>(a) Independent</p>
+<p>(b) Dependent ✅</p>
+<p>(c) Both</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>5. P(A)=0.4, P(B)=0.5, independent. Find P(A∩B)</b></p>
+<p>(a) 0.2 ✅</p>
+<p>(b) 0.9</p>
+<p>(c) 0.1</p>
+<p>(d) 0.5</p>
+</div>
+
+<div class="question">
+<p><b>6. Coin toss & dice roll → type?</b></p>
+<p>(a) Dependent</p>
+<p>(b) Independent ✅</p>
+<p>(c) Equal</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>7. P(A∩B)=P(A)P(B) means?</b></p>
+<p>(a) Dependent</p>
+<p>(b) Independent ✅</p>
+<p>(c) Equal events</p>
+<p>(d) Impossible</p>
+</div>
+
+<div class="question">
+<p><b>8. Without replacement → probability?</b></p>
+<p>(a) Constant</p>
+<p>(b) Changes ✅</p>
+<p>(c) Same</p>
+<p>(d) Zero</p>
+</div>
+
+<div class="question">
+<p><b>9. P(A)=0.6, P(B|A)=0.5 → dependent. Find P(A∩B)</b></p>
+<p>(a) 0.3 ✅</p>
+<p>(b) 0.1</p>
+<p>(c) 0.6</p>
+<p>(d) 0.5</p>
+</div>
+
+<div class="question">
+<p><b>10. Toss 2 coins → P(2 Heads)</b></p>
+<p>(a) 1/4 ✅</p>
+<p>(b) 1/2</p>
+<p>(c) 3/4</p>
+<p>(d) 1</p>
+</div>
+
+<div class="question">
+<p><b>11. P(A)=0.2, P(B)=0.3 → independent. Find P(A∪B)</b></p>
+<p>(a) 0.5</p>
+<p>(b) 0.44 ✅</p>
+<p>(c) 0.6</p>
+<p>(d) 0.2</p>
+</div>
+
+<div class="question">
+<p><b>12. Drawing balls without replacement →?</b></p>
+<p>(a) Independent</p>
+<p>(b) Dependent ✅</p>
+<p>(c) Same</p>
+<p>(d) Impossible</p>
+</div>
+
+<div class="question">
+<p><b>13. P(A)=1/2, P(B)=1/2 independent → P(A∩B)</b></p>
+<p>(a) 1/2</p>
+<p>(b) 1/4 ✅</p>
+<p>(c) 1</p>
+<p>(d) 0</p>
+</div>
+
+<div class="question">
+<p><b>14. Events affecting each other are?</b></p>
+<p>(a) Independent</p>
+<p>(b) Dependent ✅</p>
+<p>(c) Equal</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>15. Rolling dice twice →?</b></p>
+<p>(a) Dependent</p>
+<p>(b) Independent ✅</p>
+<p>(c) Same</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>16. P(A)=0.5, P(B)=0.5 dependent → P(A∩B)?</b></p>
+<p>(a) Cannot determine ✅</p>
+<p>(b) 0.25</p>
+<p>(c) 0.5</p>
+<p>(d) 1</p>
+</div>
+
+<div class="question">
+<p><b>17. Replacement makes events?</b></p>
+<p>(a) Dependent</p>
+<p>(b) Independent ✅</p>
+<p>(c) Equal</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>18. P(A∩B)=0 → events?</b></p>
+<p>(a) Independent</p>
+<p>(b) Mutually exclusive ✅</p>
+<p>(c) Dependent</p>
+<p>(d) Equal</p>
+</div>
+
+<div class="question">
+<p><b>19. Coin toss twice → probability unaffected?</b></p>
+<p>(a) True ✅</p>
+<p>(b) False</p>
+<p>(c) Depends</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>20. P(A)=0.7, P(B)=0.2 independent → P(A∩B)</b></p>
+<p>(a) 0.14 ✅</p>
+<p>(b) 0.9</p>
+<p>(c) 0.5</p>
+<p>(d) 0.2</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

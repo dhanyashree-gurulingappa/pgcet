@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Operating System</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+            color: white;
+        }
+
+        header {
+            background: rgba(0, 150, 136, 0.6);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        /* GLASS CARD */
+        .card {
+            background: rgba(255, 255, 255, 0.12);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        h2 {
+            color: #ffffff;
+        }
+
+        h3 {
+            color: #00e6d0;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th {
+            background-color: rgba(0, 150, 136, 0.8);
+            color: white;
+        }
+
+        td, th {
+            padding: 10px;
+            border: 1px solid rgba(255,255,255,0.2);
+            color: white;
+        }
+
+        hr {
+            margin: 25px 0;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        p, li {
+            color: #f1f1f1;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Operating System</h1>
+</header>
+
+<div class="container">
+<div class="card">
+
+<h2>Introduction</h2>
+<p>An Operating System (OS) acts as an intermediary between user and hardware. It manages resources like CPU, memory, and devices.</p>
+
+<ul>
+<li>Runs continuously in background</li>
+<li>Manages system resources</li>
+<li>Provides user interface (CLI & GUI)</li>
+</ul>
+
+<hr>
+
+<h2>Goals of Operating System</h2>
+
+<h3>Primary Goals</h3>
+<ul>
+<li>User Convenience</li>
+<li>Program Execution</li>
+<li>Resource Management</li>
+<li>Security</li>
+</ul>
+
+<h3>Secondary Goals</h3>
+<ul>
+<li>Efficient Resource Use</li>
+<li>Reliability</li>
+</ul>
+
+<hr>
+
+<h2>Components of OS</h2>
+<ul>
+<li><b>Shell:</b> User interaction</li>
+<li><b>Kernel:</b> Core part managing hardware</li>
+</ul>
+
+<hr>
+
+<h2>Common Operating Systems</h2>
+
+<ul>
+<li>Windows</li>
+<li>macOS</li>
+<li>Linux</li>
+<li>Unix</li>
+</ul>
+
+<hr>
+
+<h2>Applications of OS</h2>
+
+<ul>
+<li>Platform for programs</li>
+<li>Manages I/O devices</li>
+<li>Multitasking</li>
+<li>Memory & File management</li>
+<li>Security</li>
+</ul>
+
+<hr>
+
+<h2>Types of Operating Systems</h2>
+
+<h3>1. Batch OS</h3>
+<ul>
+<li>Processes jobs in batches</li>
+<li>No user interaction</li>
+<li><b>Examples:</b> Payroll systems</li>
+</ul>
+
+<h3>2. Multiprogramming OS</h3>
+<ul>
+<li>Multiple programs in memory</li>
+<li>Better CPU utilization</li>
+<li><b>Examples:</b> Banking systems</li>
+</ul>
+
+<h3>3. Multitasking OS</h3>
+<ul>
+<li>Time-sharing system</li>
+<li>Each task gets time slice</li>
+<li><b>Examples:</b> Windows</li>
+</ul>
+
+<h3>4. Multiprocessing OS</h3>
+<ul>
+<li>Uses multiple CPUs</li>
+<li>Faster processing</li>
+<li><b>Examples:</b> Linux, macOS</li>
+</ul>
+
+<h3>5. Distributed OS</h3>
+<ul>
+<li>Multiple systems connected</li>
+<li>Works as one system</li>
+<li><b>Examples:</b> LOCUS, Amoeba</li>
+</ul>
+
+<h3>6. Network OS</h3>
+<ul>
+<li>Manages network resources</li>
+<li>Server-based</li>
+<li><b>Examples:</b> Windows Server</li>
+</ul>
+
+<h3>7. Real-Time OS</h3>
+<ul>
+<li>Immediate response systems</li>
+<li>Used in robotics, medical</li>
+</ul>
+
+<h3>8. Mobile OS</h3>
+<ul>
+<li>Used in smartphones</li>
+<li><b>Examples:</b> Android, iOS</li>
+</ul>
+
+<hr>
+
+<h2>System Calls</h2>
+
+<p>System calls allow user programs to interact with OS safely.</p>
+
+<ul>
+<li>Bridge between user and kernel</li>
+<li>Executed in kernel mode</li>
+<li>Examples: open(), read(), write()</li>
+</ul>
+
+<hr>
+
+<h2>Types of System Calls</h2>
+
+<table>
+<tr>
+<th>Type</th>
+<th>Function</th>
+</tr>
+
+<tr>
+<td>File System</td>
+<td>File operations</td>
+</tr>
+
+<tr>
+<td>Process Control</td>
+<td>Create & manage processes</td>
+</tr>
+
+<tr>
+<td>Memory Management</td>
+<td>Allocate memory</td>
+</tr>
+
+<tr>
+<td>IPC</td>
+<td>Process communication</td>
+</tr>
+
+<tr>
+<td>Device Management</td>
+<td>Control devices</td>
+</tr>
+
+</table>
+
+</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Random Variable</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0d522b,#0d581d);
+color:white;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2{
+margin-top:20px;
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:10px;
+line-height:1.6;
+}
+
+.formula{
+background:rgba(255,255,255,0.15);
+padding:10px;
+border-radius:8px;
+margin:10px 0;
+font-weight:bold;
+}
+
+.question{
+background:rgba(255,255,255,0.15);
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Random Variable</h1>
+
+<div class="container">
+
+<h2>Introduction</h2>
+<p>
+A random variable is a function that assigns a real number to each outcome of a random experiment.
+</p>
+
+<div class="formula">X : S → R</div>
+
+<p>Where X is a random variable, S is sample space and R is real numbers.</p>
+
+<h2>Types of Random Variables</h2>
+
+<h3>Discrete Random Variable</h3>
+<p>Takes finite or countable values.</p>
+<div class="formula">∑ P(xi) = 1</div>
+
+<h3>Continuous Random Variable</h3>
+<p>Takes infinite values.</p>
+<div class="formula">∫ f(x) dx = 1</div>
+
+<h2>Important Formulas</h2>
+
+<div class="formula">Mean (μ) = ∑ X.P</div>
+<div class="formula">Variance σ² = E(X²) - [E(X)]²</div>
+<div class="formula">E(X) = ∑ X.P(X)</div>
+
+<h2>Probability Conditions</h2>
+
+<p>0 ≤ P ≤ 1</p>
+<p>∑ P = 1</p>
+
+<h2>Practice Questions</h2>
+
+<div class="question">
+<p><b>1. Random variable maps</b></p>
+<p>(a) Numbers to sets</p>
+<p>(b) Sample space to real numbers ✅</p>
+<p>(c) Sets to sets</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>2. X : S → R means</b></p>
+<p>(a) Function ✅</p>
+<p>(b) Graph</p>
+<p>(c) Table</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>3. Discrete variable takes</b></p>
+<p>(a) Infinite values</p>
+<p>(b) Countable values ✅</p>
+<p>(c) Continuous values</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>4. Continuous variable takes</b></p>
+<p>(a) Finite</p>
+<p>(b) Infinite ✅</p>
+<p>(c) Countable</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>5. Sum of probabilities is</b></p>
+<p>(a) 0</p>
+<p>(b) 1 ✅</p>
+<p>(c) 2</p>
+<p>(d) Infinite</p>
+</div>
+
+<div class="question">
+<p><b>6. Probability value lies between</b></p>
+<p>(a) -1 to 1</p>
+<p>(b) 0 to 1 ✅</p>
+<p>(c) 1 to 2</p>
+<p>(d) 0 to 2</p>
+</div>
+
+<div class="question">
+<p><b>7. Mean formula</b></p>
+<p>(a) ∑X</p>
+<p>(b) ∑XP ✅</p>
+<p>(c) X/P</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>8. Variance formula</b></p>
+<p>(a) E(X)</p>
+<p>(b) E(X²) - [E(X)]² ✅</p>
+<p>(c) X²</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>9. PMF is used for</b></p>
+<p>(a) Continuous</p>
+<p>(b) Discrete ✅</p>
+<p>(c) Both</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>10. PDF is used for</b></p>
+<p>(a) Discrete</p>
+<p>(b) Continuous ✅</p>
+<p>(c) Both</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>11. Expected value is</b></p>
+<p>(a) Mean ✅</p>
+<p>(b) Median</p>
+<p>(c) Mode</p>
+<p>(d) Range</p>
+</div>
+
+<div class="question">
+<p><b>12. Random variable is denoted by</b></p>
+<p>(a) small letters</p>
+<p>(b) capital letters ✅</p>
+<p>(c) numbers</p>
+<p>(d) symbols</p>
+</div>
+
+<div class="question">
+<p><b>13. Example of discrete variable</b></p>
+<p>(a) Height</p>
+<p>(b) Dice outcome ✅</p>
+<p>(c) Weight</p>
+<p>(d) Time</p>
+</div>
+
+<div class="question">
+<p><b>14. Example of continuous variable</b></p>
+<p>(a) Dice</p>
+<p>(b) Height ✅</p>
+<p>(c) Coins</p>
+<p>(d) Cards</p>
+</div>
+
+<div class="question">
+<p><b>15. Variance measures</b></p>
+<p>(a) Central value</p>
+<p>(b) Spread ✅</p>
+<p>(c) Count</p>
+<p>(d) Sum</p>
+</div>
+
+<div class="question">
+<p><b>16. If probability &gt; 1</b></p>
+<p>(a) Valid</p>
+<p>(b) Invalid ✅</p>
+<p>(c) Acceptable</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>17. Sample space contains</b></p>
+<p>(a) Outcomes ✅</p>
+<p>(b) Variables</p>
+<p>(c) Mean</p>
+<p>(d) Mode</p>
+</div>
+
+<div class="question">
+<p><b>18. Sum of PMF values</b></p>
+<p>(a) 0</p>
+<p>(b) 1 ✅</p>
+<p>(c) 2</p>
+<p>(d) Infinite</p>
+</div>
+
+<div class="question">
+<p><b>19. Continuous uses</b></p>
+<p>(a) Sum</p>
+<p>(b) Integration ✅</p>
+<p>(c) Division</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>20. Random variable helps in</b></p>
+<p>(a) Counting</p>
+<p>(b) Analysis ✅</p>
+<p>(c) Sorting</p>
+<p>(d) None</p>
+</div>
+
+</div>
+
+</body>
+</html>

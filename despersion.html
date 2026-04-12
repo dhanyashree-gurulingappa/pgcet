@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Measures of Dispersion</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0d522b,#0d581d);
+color:white;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2{
+margin-top:20px;
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:10px;
+line-height:1.6;
+}
+
+.formula{
+background:rgba(255,255,255,0.15);
+padding:10px;
+border-radius:8px;
+margin:10px 0;
+font-weight:bold;
+}
+
+.question{
+background:rgba(255,255,255,0.15);
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Measures of Dispersion</h1>
+
+<div class="container">
+
+<h2>Introduction</h2>
+<p>
+Dispersion refers to how spread out data values are around a central value like mean or median.
+It helps us understand variability and consistency of data.
+</p>
+
+<h2>Main Measures</h2>
+
+<p>Range → Difference between highest and lowest value</p>
+<p>Variance → Average of squared deviations</p>
+<p>Standard Deviation → Square root of variance</p>
+
+
+
+<h2>Types of Measures</h2>
+
+<h3>Absolute Measures</h3>
+<p>Measured in same unit as data.</p>
+
+<p>Range</p>
+<p>Mean Deviation</p>
+<p>Standard Deviation</p>
+<p>Variance</p>
+<p>Quartile Deviation</p>
+<p>Interquartile Range</p>
+
+<h3>Relative Measures</h3>
+<p>Used to compare different datasets.</p>
+
+<p>Coefficient of Range</p>
+<p>Coefficient of Variation</p>
+<p>Coefficient of Mean Deviation</p>
+<p>Coefficient of Quartile Deviation</p>
+
+
+
+<h2>Important Formulas</h2>
+
+<div class="formula">Range = L - S</div>
+<div class="formula">Variance = Σ(x - μ)² / n</div>
+<div class="formula">Standard Deviation = √Variance</div>
+<div class="formula">Mean Deviation = Σ|x - μ| / n</div>
+<div class="formula">Quartile Deviation = (Q3 - Q1) / 2</div>
+<div class="formula">Coefficient of Range = (H - S)/(H + S)</div>
+<div class="formula">C.V = σ / x̄ × 100</div>
+
+
+
+<h2>Example</h2>
+
+<p>Data: 10, 20, 15, 0, 100</p>
+<div class="formula">Range = 100 - 0 = 100</div>
+
+<p>Data: 20, 24, 31, 17, 45, 39, 51, 61</p>
+<div class="formula">Range = 61 - 17 = 44</div>
+
+
+
+<h2>Mean Deviation Steps</h2>
+
+<p>1. Find mean</p>
+<p>2. Find deviations</p>
+<p>3. Take absolute values</p>
+<p>4. Divide sum by total values</p>
+
+
+
+<h2>Practice Questions</h2>
+
+<div class="question">
+<p><b>1. Dispersion means?</b></p>
+<p>(a) Central value</p>
+<p>(b) Spread of data ✅</p>
+<p>(c) Total</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>2. Range formula?</b></p>
+<p>(a) H+S</p>
+<p>(b) H-S ✅</p>
+<p>(c) H×S</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>3. Standard deviation is?</b></p>
+<p>(a) Square</p>
+<p>(b) Root of variance ✅</p>
+<p>(c) Mean</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>4. Variance measures?</b></p>
+<p>(a) Average squared deviation ✅</p>
+<p>(b) Mean</p>
+<p>(c) Range</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>5. Absolute measure uses?</b></p>
+<p>(a) Same units ✅</p>
+<p>(b) Different units</p>
+<p>(c) Ratio</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>6. Relative measure used for?</b></p>
+<p>(a) Single data</p>
+<p>(b) Comparison ✅</p>
+<p>(c) Graph</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>7. Coefficient of variation?</b></p>
+<p>(a) σ/x̄ ×100 ✅</p>
+<p>(b) x̄/σ</p>
+<p>(c) σ+x̄</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>8. High range means?</b></p>
+<p>(a) Low variation</p>
+<p>(b) High variation ✅</p>
+<p>(c) Equal</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>9. Mean deviation uses?</b></p>
+<p>(a) Squares</p>
+<p>(b) Absolute values ✅</p>
+<p>(c) Logs</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>10. Quartile deviation?</b></p>
+<p>(a) (Q3-Q1)/2 ✅</p>
+<p>(b) Q3+Q1</p>
+<p>(c) Q3×Q1</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>11. IQR formula?</b></p>
+<p>(a) Q3-Q1 ✅</p>
+<p>(b) Q3+Q1</p>
+<p>(c) Q3×Q1</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>12. Range ignores?</b></p>
+<p>(a) Middle values ✅</p>
+<p>(b) All values</p>
+<p>(c) None</p>
+<p>(d) Mean</p>
+</div>
+
+<div class="question">
+<p><b>13. CV expressed in?</b></p>
+<p>(a) Ratio</p>
+<p>(b) Percentage ✅</p>
+<p>(c) Units</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>14. Low CV means?</b></p>
+<p>(a) High variation</p>
+<p>(b) Consistency ✅</p>
+<p>(c) Random</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>15. High CV means?</b></p>
+<p>(a) Consistency</p>
+<p>(b) High variation ✅</p>
+<p>(c) Equal</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>16. Mean deviation formula?</b></p>
+<p>(a) Σ|x-μ|/n ✅</p>
+<p>(b) Σx/n</p>
+<p>(c) Σx²</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>17. Range depends on?</b></p>
+<p>(a) Mean</p>
+<p>(b) Max & Min ✅</p>
+<p>(c) Mode</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>18. Dispersion vs central tendency?</b></p>
+<p>(a) Same</p>
+<p>(b) Different ✅</p>
+<p>(c) Equal</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>19. Standard deviation unit?</b></p>
+<p>(a) Same as data ✅</p>
+<p>(b) Square</p>
+<p>(c) None</p>
+<p>(d) Ratio</p>
+</div>
+
+<div class="question">
+<p><b>20. Variance unit?</b></p>
+<p>(a) Same</p>
+<p>(b) Squared unit ✅</p>
+<p>(c) Ratio</p>
+<p>(d) None</p>
+</div>
+
+</div>
+
+</body>
+</html>

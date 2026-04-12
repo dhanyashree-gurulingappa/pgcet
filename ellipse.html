@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ellipse</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#1E3A8A,#2563EB);
+color:white;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2{
+margin-top:20px;
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:10px;
+line-height:1.6;
+}
+
+.formula{
+background:rgba(255,255,255,0.15);
+padding:10px;
+border-radius:8px;
+margin:10px 0;
+font-weight:bold;
+}
+
+.question{
+background:rgba(255,255,255,0.15);
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Ellipse</h1>
+
+<div class="container">
+
+<h2>Introduction</h2>
+
+<p>
+An ellipse is a two-dimensional closed plane curve that looks like an oval or a flattened circle. Mathematically, an ellipse is defined as the set of all points in a plane such that the sum of the distances from two fixed points, called the foci, is constant.
+</p>
+
+<p>
+Let D1 and D2 be the foci of the ellipse, and let 2a be the length of the major axis. Then:
+</p>
+
+<div class="formula">
+|PD1| + |PD2| = 2a
+</div>
+
+<p>
+Shape of an ellipse resembles eggs, orbits of planets, badminton rackets, etc.
+</p>
+
+
+
+<h2>Parts of Ellipse</h2>
+
+<p><b>Center:</b> Midpoint of major axis.</p>
+<p><b>Foci:</b> Two fixed points defining ellipse.</p>
+<p><b>Vertex:</b> Endpoints of major and minor axes.</p>
+<p><b>Major Axis:</b> Longest diameter.</p>
+<p><b>Minor Axis:</b> Shortest diameter.</p>
+<p><b>Latus Rectum:</b> Line through focus perpendicular to major axis.</p>
+
+
+
+<h2>Standard Equation</h2>
+
+<div class="formula">
+x²/a² + y²/b² = 1
+</div>
+
+<p>
+Where a = semi-major axis and b = semi-minor axis.
+</p>
+
+
+
+<h2>General Form</h2>
+
+<div class="formula">
+(x−h)²/a² + (y−k)²/b² = 1
+</div>
+
+<p>
+(h, k) is the center of ellipse.
+</p>
+
+
+<h2>Parametric Equation</h2>
+
+<div class="formula">
+x = h + a cosθ
+</div>
+
+<div class="formula">
+y = k + b sinθ
+</div>
+
+
+
+<h2>Important Formulas</h2>
+
+<div class="formula">c² = a² − b²</div>
+<div class="formula">Eccentricity e = c/a</div>
+<div class="formula">Area = πab</div>
+<div class="formula">Latus Rectum = 2b²/a</div>
+<div class="formula">Perimeter ≈ 2π √((a² + b²)/2)</div>
+
+
+
+<h2>Tangent Equation</h2>
+
+<div class="formula">
+xx₁/a² + yy₁/b² = 1
+</div>
+
+
+
+<h2>Normal Equation</h2>
+
+<div class="formula">
+y = mx − (a² − b²)m / (a² + b²m²)
+</div>
+
+
+
+<h2>Key Properties</h2>
+
+<p>• Eccentricity: 0 < e < 1</p>
+<p>• When a = b → ellipse becomes circle</p>
+<p>• Focus lies inside ellipse</p>
+
+
+
+<h2>Practice Questions</h2>
+
+<div class="question">
+<p><b>1. Standard equation of ellipse is:</b></p>
+<p>(a) x² + y² = r²</p>
+<p>(b) x²/a² + y²/b² = 1 ✅</p>
+<p>(c) y = mx + c</p>
+<p>(d) xy = 1</p>
+</div>
+
+<div class="question">
+<p><b>2. Eccentricity of ellipse lies between:</b></p>
+<p>(a) 0 and 1 ✅</p>
+<p>(b) 1 and 2</p>
+<p>(c) 2 and 3</p>
+<p>(d) 0 and 2</p>
+</div>
+
+<div class="question">
+<p><b>3. Area of ellipse is:</b></p>
+<p>(a) πa²</p>
+<p>(b) πab ✅</p>
+<p>(c) 2πab</p>
+<p>(d) a + b</p>
+</div>
+
+<div class="question">
+<p><b>4. Relation between a, b, c is:</b></p>
+<p>(a) a² = b² + c²</p>
+<p>(b) c² = a² − b² ✅</p>
+<p>(c) b² = a² + c²</p>
+<p>(d) none</p>
+</div>
+
+<div class="question">
+<p><b>5. Foci of ellipse are:</b></p>
+<p>(a) (±ae, 0) ✅</p>
+<p>(b) (0, ±ae)</p>
+<p>(c) (a, b)</p>
+<p>(d) (0, 0)</p>
+</div>
+
+<div class="question">
+<p><b>6. Latus rectum of ellipse is:</b></p>
+<p>(a) 2b²/a ✅</p>
+<p>(b) 2a²/b</p>
+<p>(c) 4a</p>
+<p>(d) 2a</p>
+</div>
+
+<div class="question">
+<p><b>7. If a = b, ellipse becomes:</b></p>
+<p>(a) line</p>
+<p>(b) circle ✅</p>
+<p>(c) parabola</p>
+<p>(d) hyperbola</p>
+</div>
+
+<div class="question">
+<p><b>8. Parametric form of ellipse is:</b></p>
+<p>(a) x = a sinθ, y = b sinθ</p>
+<p>(b) x = a cosθ, y = b sinθ ✅</p>
+<p>(c) x = at, y = bt</p>
+<p>(d) x = t²</p>
+</div>
+
+<div class="question">
+<p><b>9. Major axis length is:</b></p>
+<p>(a) a</p>
+<p>(b) 2a ✅</p>
+<p>(c) b</p>
+<p>(d) 2b</p>
+</div>
+
+<div class="question">
+<p><b>10. Minor axis length is:</b></p>
+<p>(a) 2a</p>
+<p>(b) b</p>
+<p>(c) 2b ✅</p>
+<p>(d) a</p>
+</div>
+
+<div class="question">
+<p><b>11. Center of ellipse is:</b></p>
+<p>(a) focus</p>
+<p>(b) midpoint of axes ✅</p>
+<p>(c) vertex</p>
+<p>(d) origin only</p>
+</div>
+
+<div class="question">
+<p><b>12. Tangent equation is:</b></p>
+<p>(a) x² + y² = 1</p>
+<p>(b) xx₁/a² + yy₁/b² = 1 ✅</p>
+<p>(c) y = mx + c</p>
+<p>(d) xy = 1</p>
+</div>
+
+<div class="question">
+<p><b>13. Eccentricity of circle is:</b></p>
+<p>(a) 1</p>
+<p>(b) 0 ✅</p>
+<p>(c) 2</p>
+<p>(d) 0.5</p>
+</div>
+
+<div class="question">
+<p><b>14. Director circle radius is:</b></p>
+<p>(a) √(a² − b²)</p>
+<p>(b) √(a² + b²) ✅</p>
+<p>(c) a − b</p>
+<p>(d) ab</p>
+</div>
+
+<div class="question">
+<p><b>15. Equation x²/a² + y²/b² = 1 represents:</b></p>
+<p>(a) parabola</p>
+<p>(b) ellipse ✅</p>
+<p>(c) circle</p>
+<p>(d) line</p>
+</div>
+
+<div class="question">
+<p><b>16. If a > b then ellipse is:</b></p>
+<p>(a) vertical</p>
+<p>(b) horizontal dominant axis ✅</p>
+<p>(c) circle</p>
+<p>(d) line</p>
+</div>
+
+<div class="question">
+<p><b>17. Perimeter of ellipse is:</b></p>
+<p>(a) exact formula exists</p>
+<p>(b) approximation only ✅</p>
+<p>(c) πr</p>
+<p>(d) 2πr²</p>
+</div>
+
+<div class="question">
+<p><b>18. Focus is located:</b></p>
+<p>(a) outside ellipse</p>
+<p>(b) inside ellipse but not center</p>
+<p>(c) inside on axis only</p>
+<p>(d) inside on major axis only ✅</p>
+</div>
+
+<div class="question">
+<p><b>19. Shape of ellipse is:</b></p>
+<p>(a) triangle</p>
+<p>(b) oval-like curve ✅</p>
+<p>(c) square</p>
+<p>(d) line</p>
+</div>
+
+<div class="question">
+<p><b>20. If eccentricity increases:</b></p>
+<p>(a) becomes circle</p>
+<p>(b) becomes more stretched ✅</p>
+<p>(c) becomes square</p>
+<p>(d) unchanged</p>
+</div>
+
+</div>
+
+</body>
+</html>

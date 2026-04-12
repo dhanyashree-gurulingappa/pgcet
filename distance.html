@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Distance of a Point From a Line</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#1E3A8A,#2563EB);
+color:white;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2{
+margin-top:20px;
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:10px;
+line-height:1.6;
+}
+
+.formula{
+background:rgba(255,255,255,0.15);
+padding:10px;
+border-radius:8px;
+margin:10px 0;
+font-weight:bold;
+}
+
+.exercise{
+margin-top:30px;
+}
+
+.question{
+background:rgba(255,255,255,0.15);
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Distance of a Point From a Line</h1>
+
+<div class="container">
+
+<h2>Introduction</h2>
+
+<p>
+The concept of distance is fundamental in geometry, whether you're measuring the length between two points or determining how far a point is from a specific geometric object. One of the most common distance-related problems involves finding the shortest distance between a point and a line. This concept is not only crucial in theoretical mathematics but also has practical applications in fields such as engineering, computer graphics, and physics.
+</p>
+
+<p>
+To understand the distance from a point to a line, imagine a line in a 2D plane and a point located somewhere in space. The shortest path from the point to the line is always the perpendicular distance.
+</p>
+
+<h2>Formula for Distance in 2D</h2>
+
+<div class="formula">
+d = |Ax₁ + By₁ + C| / √(A² + B²)
+</div>
+
+<p>
+Where A, B, C are coefficients of Ax + By + C = 0 and (x₁, y₁) is the point.
+</p>
+
+<h2>Formula for Distance in 3D</h2>
+
+<div class="formula">
+D = |AP⃗ × v⃗| / |v⃗|
+</div>
+
+<h2>Derivation (2D)</h2>
+
+<p>
+Consider a line (L: Ax + By + C = 0) whose distance from the point P(x₁, y₁) is d.
+</p>
+
+<p>
+Draw a perpendicular from the point to the line. Let the foot of perpendicular be M.
+</p>
+
+<p>
+Using area of triangle method:
+</p>
+
+<div class="formula">
+2 × Area of triangle = |Ax₁ + By₁ + C|
+</div>
+
+<p>
+Also using geometry:
+</p>
+
+<div class="formula">
+d = |Ax₁ + By₁ + C| / √(A² + B²)
+</div>
+
+<h2>Derivation (3D)</h2>
+
+<p>
+Let A be a point on the line and v⃗ be direction vector of the line.
+</p>
+
+<p>
+Area of parallelogram:
+</p>
+
+<div class="formula">
+Area = |AP⃗ × v⃗|
+</div>
+
+<p>
+Also:
+</p>
+
+<div class="formula">
+Area = |v⃗| × D
+</div>
+
+<p>
+So:
+</p>
+
+<div class="formula">
+D = |AP⃗ × v⃗| / |v⃗|
+</div>
+
+<h2>Key Point</h2>
+
+<p>
+The shortest distance from a point to a line is always the perpendicular distance.
+</p>
+
+<!-- QUESTIONS -->
+
+<div class="exercise">
+<h2>Practice Questions</h2>
+
+<div class="question">
+<p><b>1. Distance of a point from a line is always:</b></p>
+<p>(a) Slanted distance</p>
+<p>(b) Perpendicular distance ✅</p>
+<p>(c) Longest distance</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>2. Formula of distance in 2D is:</b></p>
+<p>(a) Ax + By + C</p>
+<p>(b) |Ax₁ + By₁ + C| / √(A² + B²) ✅</p>
+<p>(c) √(A² + B²)</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>3. If point lies on line distance is:</b></p>
+<p>(a) 1</p>
+<p>(b) 0 ✅</p>
+<p>(c) Infinity</p>
+<p>(d) Undefined</p>
+</div>
+
+<div class="question">
+<p><b>4. Line equation used is:</b></p>
+<p>(a) x² + y² = r²</p>
+<p>(b) Ax + By + C = 0 ✅</p>
+<p>(c) y = mx + c</p>
+<p>(d) x + y</p>
+</div>
+
+<div class="question">
+<p><b>5. 3D formula uses:</b></p>
+<p>(a) Dot product</p>
+<p>(b) Cross product ✅</p>
+<p>(c) Addition</p>
+<p>(d) Subtraction</p>
+</div>
+
+<div class="question">
+<p><b>6. Distance is always:</b></p>
+<p>(a) Vector</p>
+<p>(b) Scalar ✅</p>
+<p>(c) Matrix</p>
+<p>(d) Complex number</p>
+</div>
+
+<div class="question">
+<p><b>7. If Ax₁ + By₁ + C = 0 then distance is:</b></p>
+<p>(a) 1</p>
+<p>(b) 0 ✅</p>
+<p>(c) A</p>
+<p>(d) B</p>
+</div>
+
+<div class="question">
+<p><b>8. Denominator in formula is:</b></p>
+<p>(a) √(A² + B²) ✅</p>
+<p>(b) A + B</p>
+<p>(c) AB</p>
+<p>(d) A² - B²</p>
+</div>
+
+<div class="question">
+<p><b>9. AP⃗ means:</b></p>
+<p>(a) Radius</p>
+<p>(b) Vector from A to P ✅</p>
+<p>(c) Point</p>
+<p>(d) Line</p>
+</div>
+
+<div class="question">
+<p><b>10. Shortest distance is:</b></p>
+<p>(a) Maximum</p>
+<p>(b) Minimum perpendicular distance ✅</p>
+<p>(c) Zero always</p>
+<p>(d) Infinite</p>
+</div>
+
+<div class="question">
+<p><b>11. If point moves away distance:</b></p>
+<p>(a) Decreases</p>
+<p>(b) Increases ✅</p>
+<p>(c) Zero</p>
+<p>(d) Constant</p>
+</div>
+
+<div class="question">
+<p><b>12. Distance formula is derived using:</b></p>
+<p>(a) Triangle area method ✅</p>
+<p>(b) Circle formula</p>
+<p>(c) Probability</p>
+<p>(d) Algebra only</p>
+</div>
+
+<div class="question">
+<p><b>13. In 2D we use:</b></p>
+<p>(a) x only</p>
+<p>(b) x, y ✅</p>
+<p>(c) x, y, z</p>
+<p>(d) none</p>
+</div>
+
+<div class="question">
+<p><b>14. Cross product gives:</b></p>
+<p>(a) Scalar</p>
+<p>(b) Vector perpendicular ✅</p>
+<p>(c) Zero always</p>
+<p>(d) Matrix</p>
+</div>
+
+<div class="question">
+<p><b>15. Distance is:</b></p>
+<p>(a) Always zero</p>
+<p>(b) Always positive ✅</p>
+<p>(c) Negative</p>
+<p>(d) Complex</p>
+</div>
+
+<div class="question">
+<p><b>16. 3D distance uses:</b></p>
+<p>(a) Vector algebra ✅</p>
+<p>(b) Trigonometry only</p>
+<p>(c) Integration</p>
+<p>(d) Limits</p>
+</div>
+
+<div class="question">
+<p><b>17. If line is vertical formula works?</b></p>
+<p>(a) No</p>
+<p>(b) Yes ✅</p>
+<p>(c) Sometimes</p>
+<p>(d) Undefined</p>
+</div>
+
+<div class="question">
+<p><b>18. If point is on line:</b></p>
+<p>(a) Distance is max</p>
+<p>(b) Distance is zero ✅</p>
+<p>(c) Infinite</p>
+<p>(d) Undefined</p>
+</div>
+
+<div class="question">
+<p><b>19. Distance formula gives:</b></p>
+<p>(a) Area</p>
+<p>(b) Shortest gap ✅</p>
+<p>(c) Volume</p>
+<p>(d) Angle</p>
+</div>
+
+<div class="question">
+<p><b>20. Direction vector is used in:</b></p>
+<p>(a) 3D formula ✅</p>
+<p>(b) 2D only</p>
+<p>(c) Circle only</p>
+<p>(d) None</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

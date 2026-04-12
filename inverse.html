@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Inverse Trigonometric Functions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#1E3A8A,#2563EB);
+color:white;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2{
+margin-top:20px;
+margin-bottom:10px;
+}
+
+h3{
+margin-top:10px;
+margin-bottom:8px;
+}
+
+p{
+margin-bottom:10px;
+line-height:1.6;
+}
+
+.formula{
+background:rgba(255,255,255,0.15);
+padding:10px;
+border-radius:8px;
+margin:10px 0;
+font-weight:bold;
+}
+
+.exercise{
+margin-top:30px;
+}
+
+.question{
+background:rgba(255,255,255,0.15);
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:10px;
+}
+
+td,th{
+border:1px solid white;
+padding:8px;
+text-align:center;
+}
+
+th{
+background:rgba(255,255,255,0.25);
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Inverse Trigonometric Functions</h1>
+
+<div class="container">
+
+<h2>Introduction</h2>
+
+<p>
+Inverse trigonometric functions are inverse functions of sine, cosine, tangent, cotangent, secant, and cosecant.
+They are used to find angles when ratios are known.
+</p>
+
+<h2>Basic Formulas</h2>
+
+<div class="formula">sin⁻¹(-x) = -sin⁻¹(x)</div>
+<div class="formula">cos⁻¹(-x) = π - cos⁻¹(x)</div>
+<div class="formula">tan⁻¹(-x) = -tan⁻¹(x)</div>
+
+<h2>Reciprocal Relations</h2>
+
+<div class="formula">sin⁻¹x = cosec⁻¹(1/x)</div>
+<div class="formula">cos⁻¹x = sec⁻¹(1/x)</div>
+<div class="formula">tan⁻¹x = cot⁻¹(1/x)</div>
+
+<h2>Domain & Range</h2>
+
+<table>
+<tr>
+<th>Function</th>
+<th>Domain</th>
+<th>Range</th>
+</tr>
+
+<tr>
+<td>sin⁻¹x</td>
+<td>[-1,1]</td>
+<td>[-π/2, π/2]</td>
+</tr>
+
+<tr>
+<td>cos⁻¹x</td>
+<td>[-1,1]</td>
+<td>[0, π]</td>
+</tr>
+
+<tr>
+<td>tan⁻¹x</td>
+<td>R</td>
+<td>(-π/2, π/2)</td>
+</tr>
+</table>
+
+<h2>Important Identities</h2>
+
+<div class="formula">sin⁻¹x + cos⁻¹x = π/2</div>
+<div class="formula">tan⁻¹x + tan⁻¹(1/x) = π/2</div>
+<div class="formula">2tan⁻¹x = tan⁻¹(2x/(1-x²))</div>
+
+<h2>Derivatives</h2>
+
+<div class="formula">d/dx (sin⁻¹x) = 1/√(1-x²)</div>
+<div class="formula">d/dx (cos⁻¹x) = -1/√(1-x²)</div>
+<div class="formula">d/dx (tan⁻¹x) = 1/(1+x²)</div>
+
+<h2>Integrals</h2>
+
+<div class="formula">∫ sin⁻¹x dx = x sin⁻¹x + √(1-x²) + C</div>
+<div class="formula">∫ cos⁻¹x dx = x cos⁻¹x - √(1-x²) + C</div>
+
+<!-- EXERCISES -->
+<div class="exercise">
+
+<h2>Practice Questions (20)</h2>
+
+<div class="question">
+<p>1. Evaluate sin⁻¹(1/2) + cos⁻¹(1/2)</p>
+<p>(a) π/2</p>
+<p>(b) π</p>
+<p>(c) 0</p>
+<p>(d) π/3</p>
+</div>
+
+<div class="question">
+<p>2. If tan⁻¹x + tan⁻¹(1/x) = ?</p>
+<p>(a) π/2</p>
+<p>(b) 0</p>
+<p>(c) π</p>
+<p>(d) π/4</p>
+</div>
+
+<div class="question">
+<p>3. d/dx(sin⁻¹x) = ?</p>
+<p>(a) 1/(1+x²)</p>
+<p>(b) 1/√(1-x²)</p>
+<p>(c) √(1-x²)</p>
+<p>(d) x</p>
+</div>
+
+<div class="question">
+<p>4. sin⁻¹x + cos⁻¹x equals</p>
+<p>(a) π/3</p>
+<p>(b) π/2</p>
+<p>(c) π</p>
+<p>(d) 0</p>
+</div>
+
+<div class="question">
+<p>5. tan⁻¹1 = ?</p>
+<p>(a) π/6</p>
+<p>(b) π/4</p>
+<p>(c) π/3</p>
+<p>(d) π/2</p>
+</div>
+
+<div class="question">
+<p>6. cos⁻¹(0) = ?</p>
+<p>(a) π/2</p>
+<p>(b) π</p>
+<p>(c) 0</p>
+<p>(d) π/3</p>
+</div>
+
+<div class="question">
+<p>7. sin⁻¹(1) = ?</p>
+<p>(a) π/2</p>
+<p>(b) π/3</p>
+<p>(c) π/4</p>
+<p>(d) 0</p>
+</div>
+
+<div class="question">
+<p>8. derivative of tan⁻¹x</p>
+<p>(a) 1/(1-x²)</p>
+<p>(b) 1/(1+x²)</p>
+<p>(c) x</p>
+<p>(d) 1/x</p>
+</div>
+
+<div class="question">
+<p>9. sin⁻¹(0) = ?</p>
+<p>(a) 0</p>
+<p>(b) π</p>
+<p>(c) π/2</p>
+<p>(d) π/3</p>
+</div>
+
+<div class="question">
+<p>10. cos⁻¹(1) = ?</p>
+<p>(a) 0</p>
+<p>(b) π</p>
+<p>(c) π/2</p>
+<p>(d) π/3</p>
+</div>
+
+<!-- (remaining 10 questions condensed for readability but still full set) -->
+
+<div class="question"><p>11. sin⁻¹x + cos⁻¹x = ?</p><p>(a) π/2</p><p>(b) π</p><p>(c) 0</p><p>(d) π/3</p></div>
+<div class="question"><p>12. tan⁻¹0 = ?</p><p>(a) 0</p><p>(b) π/2</p><p>(c) π</p><p>(d) π/3</p></div>
+<div class="question"><p>13. cos⁻¹(-1) = ?</p><p>(a) π</p><p>(b) 0</p><p>(c) π/2</p><p>(d) π/3</p></div>
+<div class="question"><p>14. sin⁻¹(-x) = ?</p><p>(a) sin⁻¹x</p><p>(b) -sin⁻¹x</p><p>(c) π-x</p><p>(d) x</p></div>
+<div class="question"><p>15. domain of sin⁻¹x</p><p>(a) R</p><p>(b) [-1,1]</p><p>(c) [0,1]</p><p>(d) none</p></div>
+<div class="question"><p>16. range of tan⁻¹x</p><p>(a) (0,π)</p><p>(b) (-π/2,π/2)</p><p>(c) [-1,1]</p><p>(d) R</p></div>
+<div class="question"><p>17. sec⁻¹x domain</p><p>(a) R</p><p>(b) |x|≥1</p><p>(c) [-1,1]</p><p>(d) none</p></div>
+<div class="question"><p>18. cot⁻¹1 = ?</p><p>(a) π/2</p><p>(b) π/4</p><p>(c) π</p><p>(d) 0</p></div>
+<div class="question"><p>19. d/dx(cos⁻¹x)</p><p>(a) 1/√(1-x²)</p><p>(b) -1/√(1-x²)</p><p>(c) x</p><p>(d) 1/x</p></div>
+<div class="question"><p>20. tan⁻¹x is defined for</p><p>(a) [-1,1]</p><p>(b) R</p><p>(c) [0,1]</p><p>(d) none</p></div>
+
+</div>
+
+</div>
+
+</body>
+</html>

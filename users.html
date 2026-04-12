@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Users</title>
+
+<style>
+body{
+    font-family: Arial;
+    padding:20px;
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+.user-card{
+    background:#f4f4f4;
+    padding:15px;
+    margin:10px 0;
+    border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Users who accessed:</h1>
+
+<div id="userList"></div>
+
+<script>
+let users = JSON.parse(localStorage.getItem("users")) || [];
+
+let container = document.getElementById("userList");
+
+if(users.length === 0){
+    container.innerHTML = "<p>No users yet</p>";
+}
+else{
+    users.forEach(u => {
+        let div = document.createElement("div");
+        div.className = "user-card";
+
+        div.innerHTML = `
+            <b>Name:</b> ${u.name} <br>
+            <b>Email:</b> ${u.email} <br>
+            <b>Phone:</b> ${u.phone}
+        `;
+
+        container.appendChild(div);
+    });
+}
+</script>
+
+</body>
+</html>

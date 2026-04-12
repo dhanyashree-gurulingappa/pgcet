@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Skewness - Measures and Interpretation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0d522b,#0d581d);
+color:white;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2{
+margin-top:20px;
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:10px;
+line-height:1.6;
+}
+
+.formula{
+background:rgba(255,255,255,0.15);
+padding:10px;
+border-radius:8px;
+margin:10px 0;
+font-weight:bold;
+}
+
+.question{
+background:rgba(255,255,255,0.15);
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Skewness - Measures and Interpretation</h1>
+
+<div class="container">
+
+<h2>Introduction</h2>
+
+<p>
+Skewness is a statistical measure that shows the asymmetry of data distribution. It tells whether the data is skewed to the left or right.
+</p>
+
+<h2>Types of Skewness</h2>
+
+<h3>Positive Skewness</h3>
+<p>Right tail is longer.</p>
+<div class="formula">Mean > Median > Mode</div>
+
+<h3>Negative Skewness</h3>
+<p>Left tail is longer.</p>
+<div class="formula">Mean < Median < Mode</div>
+
+<h3>Zero Skewness</h3>
+<p>Perfect symmetric distribution.</p>
+<div class="formula">Mean = Median = Mode</div>
+
+<h2>Formulas</h2>
+
+<div class="formula">Sk = (Mean - Mode) / SD</div>
+<div class="formula">Sk = 3(Mean - Median) / SD</div>
+<div class="formula">Bowley = (Q3 + Q1 - 2Q2) / (Q3 - Q1)</div>
+<div class="formula">Kelly = (P90 + P10 - 2P50) / (P90 - P10)</div>
+
+<h2>Interpretation</h2>
+
+<p>Sk &gt; 0 → Positive skew</p>
+<p>Sk &lt; 0 → Negative skew</p>
+<p>Sk = 0 → Symmetrical</p>
+
+<h2>Practice Questions</h2>
+
+<div class="question">
+<p><b>1. If Mean &gt; Median, distribution is</b></p>
+<p>(a) Symmetric</p>
+<p>(b) Negative skew</p>
+<p>(c) Positive skew ✅</p>
+<p>(d) Uniform</p>
+</div>
+
+<div class="question">
+<p><b>2. If Mean &lt; Median, distribution is</b></p>
+<p>(a) Positive skew</p>
+<p>(b) Negative skew ✅</p>
+<p>(c) Symmetric</p>
+<p>(d) Random</p>
+</div>
+
+<div class="question">
+<p><b>3. Skewness of normal distribution</b></p>
+<p>(a) 1</p>
+<p>(b) -1</p>
+<p>(c) 0 ✅</p>
+<p>(d) 2</p>
+</div>
+
+<div class="question">
+<p><b>4. Formula of Karl Pearson skewness</b></p>
+<p>(a) Mean/SD</p>
+<p>(b) (Mean - Mode)/SD ✅</p>
+<p>(c) Mode/Mean</p>
+<p>(d) SD/Mean</p>
+</div>
+
+<div class="question">
+<p><b>5. Positive skew means</b></p>
+<p>(a) Left tail longer</p>
+<p>(b) Right tail longer ✅</p>
+<p>(c) Equal tails</p>
+<p>(d) No tail</p>
+</div>
+
+<div class="question">
+<p><b>6. Negative skew means</b></p>
+<p>(a) Right tail longer</p>
+<p>(b) Left tail longer ✅</p>
+<p>(c) Symmetric</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>7. Skewness depends on</b></p>
+<p>(a) Shape of distribution ✅</p>
+<p>(b) Size</p>
+<p>(c) Units</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>8. If Mean = Median = Mode</b></p>
+<p>(a) Skewed</p>
+<p>(b) Symmetric ✅</p>
+<p>(c) Positive</p>
+<p>(d) Negative</p>
+</div>
+
+<div class="question">
+<p><b>9. Bowley skewness uses</b></p>
+<p>(a) Mean</p>
+<p>(b) Quartiles ✅</p>
+<p>(c) Mode</p>
+<p>(d) SD</p>
+</div>
+
+<div class="question">
+<p><b>10. Kelly skewness uses</b></p>
+<p>(a) Percentiles ✅</p>
+<p>(b) Mean</p>
+<p>(c) Mode</p>
+<p>(d) Range</p>
+</div>
+
+<div class="question">
+<p><b>11. If Sk &gt; 0 then</b></p>
+<p>(a) Left skew</p>
+<p>(b) Right skew ✅</p>
+<p>(c) Symmetric</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>12. If Sk &lt; 0 then</b></p>
+<p>(a) Right skew</p>
+<p>(b) Left skew ✅</p>
+<p>(c) Symmetric</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>13. Skewness shows</b></p>
+<p>(a) Spread</p>
+<p>(b) Shape ✅</p>
+<p>(c) Size</p>
+<p>(d) Count</p>
+</div>
+
+<div class="question">
+<p><b>14. Symmetrical curve is</b></p>
+<p>(a) Sk &gt; 0</p>
+<p>(b) Sk &lt; 0</p>
+<p>(c) Sk = 0 ✅</p>
+<p>(d) Sk = 1</p>
+</div>
+
+<div class="question">
+<p><b>15. Mean is pulled by</b></p>
+<p>(a) Extreme values ✅</p>
+<p>(b) Middle values</p>
+<p>(c) Mode</p>
+<p>(d) Median</p>
+</div>
+
+<div class="question">
+<p><b>16. In positive skew</b></p>
+<p>(a) Mean highest ✅</p>
+<p>(b) Median highest</p>
+<p>(c) Mode highest</p>
+<p>(d) All equal</p>
+</div>
+
+<div class="question">
+<p><b>17. In negative skew</b></p>
+<p>(a) Mode highest ✅</p>
+<p>(b) Mean highest</p>
+<p>(c) Median highest</p>
+<p>(d) Equal</p>
+</div>
+
+<div class="question">
+<p><b>18. Skewness coefficient is</b></p>
+<p>(a) Unitless ✅</p>
+<p>(b) With unit</p>
+<p>(c) Always positive</p>
+<p>(d) Always negative</p>
+</div>
+
+<div class="question">
+<p><b>19. Extreme skewness occurs when</b></p>
+<p>(a) Sk = 0</p>
+<p>(b) Sk &gt; 1 or &lt; -1 ✅</p>
+<p>(c) Sk = 1</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>20. Skewness helps in</b></p>
+<p>(a) Shape analysis ✅</p>
+<p>(b) Counting data</p>
+<p>(c) Sorting</p>
+<p>(d) None</p>
+</div>
+
+</div>
+
+</body>
+</html>

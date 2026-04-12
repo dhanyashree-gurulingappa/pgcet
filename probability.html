@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Probability & Statistics Topics</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+background:linear-gradient(135deg,#6a11cb,#b721ff);
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+color:white;
+perspective:1000px;
+overflow:hidden;
+}
+
+/* Floating circles */
+
+.circle{
+position:absolute;
+border-radius:50%;
+background:rgba(255,255,255,0.15);
+animation:float 8s infinite ease-in-out;
+}
+
+.circle:nth-child(1){
+width:140px;
+height:140px;
+top:10%;
+left:10%;
+}
+
+.circle:nth-child(2){
+width:200px;
+height:200px;
+bottom:10%;
+right:10%;
+animation-delay:2s;
+}
+
+.circle:nth-child(3){
+width:90px;
+height:90px;
+bottom:25%;
+left:25%;
+animation-delay:4s;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-30px);}
+100%{transform:translateY(0);}
+}
+
+/* Title */
+
+h1{
+font-size:34px;
+margin-bottom:10px;
+animation:fadeDown 1.5s ease;
+}
+
+h2{
+margin-bottom:30px;
+font-weight:400;
+animation:fadeDown 2s ease;
+}
+
+@keyframes fadeDown{
+from{
+opacity:0;
+transform:translateY(-40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* Container */
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+width:85%;
+max-width:900px;
+}
+
+/* Cards */
+
+.card{
+position:relative;
+overflow:hidden;
+width:260px;
+height:80px;
+background:linear-gradient(135deg,#6a11cb,#b721ff);
+border-radius:50px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:15px;
+font-weight:bold;
+cursor:pointer;
+transition:0.4s;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+animation:fadeUp 1.5s ease;
+text-align:center;
+padding:10px;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* Hover */
+
+.card:hover{
+transform:scale(1.05);
+background:linear-gradient(135deg,#c471f5,#fa71cd);
+}
+
+/* Click */
+
+.card:active{
+transform:scale(0.95);
+}
+
+/* Glow */
+
+.card::before{
+content:"";
+position:absolute;
+width:0%;
+height:100%;
+border-radius:50px;
+background:rgba(255,255,255,0.2);
+transition:0.4s;
+}
+
+.card:hover::before{
+width:100%;
+}
+
+/* Back button */
+
+.back{
+position:absolute;
+top:20px;
+left:20px;
+background:white;
+color:#6a11cb;
+padding:8px 16px;
+border-radius:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.back:hover{
+background:#ddd;
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+.card{
+width:100%;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Floating -->
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<a href="math_topics.html" class="back">← Back</a>
+
+<h1>Probability & Statistics</h1>
+<h2>Select a topic to practice</h2>
+
+<div class="container">
+
+<div class="card" onclick="location.href='averages.html'">Averages</div>
+<div class="card" onclick="location.href='events.html'">Dependent & Independent Events</div>
+<div class="card" onclick="location.href='frequency.html'">Frequency Distribution</div>
+<div class="card" onclick="location.href='despersion.html'">Dispersion</div>
+<div class="card" onclick="location.href='skewness.html'">Skewness</div>
+<div class="card" onclick="location.href='correlation.html'">Correlation & Regression</div>
+<div class="card" onclick="location.href='random.html'">Random Variables</div>
+
+</div>
+
+</body>
+</html>

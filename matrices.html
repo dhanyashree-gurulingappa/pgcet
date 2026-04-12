@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Matrices - Theory</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#c623b5,#c71caa);
+color:white;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2{
+margin-top:20px;
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:10px;
+line-height:1.6;
+}
+
+ul{
+margin-left:20px;
+margin-bottom:10px;
+}
+
+.formula{
+background:rgba(255,255,255,0.15);
+padding:10px;
+border-radius:8px;
+margin:10px 0;
+font-weight:bold;
+}
+.exercise{
+margin-top:30px;
+}
+
+.question{
+background:rgba(255,255,255,0.15);
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+.exercise{
+margin-top:30px;
+}
+
+.question{
+background:rgba(255,255,255,0.15);
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Matrices</h1>
+
+<div class="container">
+
+<h2>Introduction</h2>
+
+<p>
+A matrix is an arrangement of numbers in rows and columns. If a matrix has m rows and n columns, it is called a matrix of order m × n.
+</p>
+
+<div class="formula">
+A = [a<sub>ij</sub>] (m × n)
+</div>
+
+
+
+<h2>Basic Definitions</h2>
+
+<h3>Diagonal Elements</h3>
+<p>Elements where row number equals column number (i = j).</p>
+
+<h3>Diagonal Matrix</h3>
+<p>A square matrix where all non-diagonal elements are zero.</p>
+
+<h3>Scalar Matrix</h3>
+<p>A diagonal matrix with equal diagonal elements.</p>
+
+<h3>Identity Matrix</h3>
+<div class="formula">
+I₂ = [1 0; 0 1] &nbsp;&nbsp;&nbsp; I₃ = [1 0 0; 0 1 0; 0 0 1]
+</div>
+
+<h3>Triangular Matrix</h3>
+<ul>
+<li>Upper triangular: a<sub>ij</sub> = 0 when i > j</li>
+<li>Lower triangular: a<sub>ij</sub> = 0 when i < j</li>
+</ul>
+
+
+
+<h2>Matrix Operations</h2>
+
+<h3>Addition</h3>
+<p>Matrices can be added only if they are of the same order.</p>
+<div class="formula">A + B = [a<sub>ij</sub> + b<sub>ij</sub>]</div>
+
+<h3>Scalar Multiplication</h3>
+<div class="formula">kA = [k × a<sub>ij</sub>]</div>
+
+<h3>Multiplication</h3>
+<p>Possible only if number of columns of A equals rows of B.</p>
+<div class="formula">(AB) ≠ (BA)</div>
+
+
+
+<h2>Transpose</h2>
+
+<p>The transpose of a matrix is obtained by interchanging rows and columns.</p>
+
+<div class="formula">Aᵀ = [a<sub>ji</sub>]</div>
+
+
+
+<h2>Types of Special Matrices</h2>
+
+<ul>
+<li>Idempotent: A² = A</li>
+<li>Involutory: A² = I</li>
+<li>Nilpotent: Aⁿ = 0</li>
+<li>Symmetric: Aᵀ = A</li>
+<li>Skew Symmetric: Aᵀ = −A</li>
+</ul>
+
+
+
+<h2>Determinant & Inverse</h2>
+
+<h3>Inverse of Matrix</h3>
+<div class="formula">
+A⁻¹ = adj(A) / |A|
+</div>
+
+<p>Exists only if determinant is not zero.</p>
+
+
+
+<h2>Rank of Matrix</h2>
+
+<p>
+Rank of a matrix is the maximum number of linearly independent rows or columns.
+</p>
+
+<ul>
+<li>Rank of zero matrix = 0</li>
+<li>Rank of identity matrix = n</li>
+<li>Rank does not change under elementary operations</li>
+</ul>
+
+
+
+<h2>Important Properties</h2>
+
+<ul>
+<li>(A + B)ᵀ = Aᵀ + Bᵀ</li>
+<li>(AB)ᵀ = BᵀAᵀ</li>
+<li>(A⁻¹)ᵀ = (Aᵀ)⁻¹</li>
+<li>AB ≠ BA (generally)</li>
+</ul>
+
+
+
+<h2>System of Equations</h2>
+
+<p>
+Matrices are used to solve systems of linear equations.
+</p>
+
+<div class="formula">
+AX = B
+</div>
+
+<p>
+Solutions depend on rank and determinant.
+</p>
+<div class="exercise">
+
+<h2>Practice Questions</h2>
+
+<div class="question">
+<p><b>1. If a matrix has 12 elements, which of the following cannot be its order?</b></p>
+<p>(a) 3 × 4</p>
+<p>(b) 6 × 2</p>
+<p>(c) 5 × 2 ❌</p>
+<p>(d) 12 × 1</p>
+<p><b>Answer: C</b></p>
+</div>
+
+<div class="question">
+<p><b>2. What is the condition for two matrices A and B to be added?</b></p>
+<p>(a) Same columns</p>
+<p>(b) Columns of A = rows of B</p>
+<p>(c) Same order ✅</p>
+<p>(d) Both square</p>
+<p><b>Answer: C</b></p>
+</div>
+
+<div class="question">
+<p><b>3. If A is 3×2 and B is 2×5, what is order of AB?</b></p>
+<p>(a) 2 × 2</p>
+<p>(b) 3 × 5 ✅</p>
+<p>(c) 5 × 3</p>
+<p>(d) 3 × 2</p>
+<p><b>Answer: B</b></p>
+</div>
+
+<div class="question">
+<p><b>4. A square matrix is symmetric if:</b></p>
+<p>(a) Aᵀ = −A</p>
+<p>(b) Aᵀ = A ✅</p>
+<p>(c) |A| = 0</p>
+<p>(d) A² = I</p>
+<p><b>Answer: B</b></p>
+</div>
+
+<div class="question">
+<p><b>5. Determinant of identity matrix is:</b></p>
+<p>(a) 0</p>
+<p>(b) Order</p>
+<p>(c) 1 ✅</p>
+<p>(d) −1</p>
+<p><b>Answer: C</b></p>
+</div>
+
+<div class="question">
+<p><b>6. If |A| = 0, matrix is:</b></p>
+<p>(a) Non-singular</p>
+<p>(b) Singular ✅</p>
+<p>(c) Identity</p>
+<p>(d) Orthogonal</p>
+<p><b>Answer: B</b></p>
+</div>
+
+<div class="question">
+<p><b>7. A · A⁻¹ equals:</b></p>
+<p>(a) A</p>
+<p>(b) 0</p>
+<p>(c) I ✅</p>
+<p>(d) A²</p>
+<p><b>Answer: C</b></p>
+</div>
+
+<div class="question">
+<p><b>8. In skew-symmetric matrix, diagonal elements are:</b></p>
+<p>(a) 1</p>
+<p>(b) 0 ✅</p>
+<p>(c) Any number</p>
+<p>(d) Negative</p>
+<p><b>Answer: B</b></p>
+</div>
+
+<div class="question">
+<p><b>9. (AB)ᵀ =</b></p>
+<p>(a) AᵀBᵀ</p>
+<p>(b) BᵀAᵀ ✅</p>
+<p>(c) AB</p>
+<p>(d) BA</p>
+<p><b>Answer: B</b></p>
+</div>
+
+<div class="question">
+<p><b>10. Trace of matrix is:</b></p>
+<p>(a) Product of elements</p>
+<p>(b) Sum of diagonal elements ✅</p>
+<p>(c) Determinant</p>
+<p>(d) Sum of all elements</p>
+<p><b>Answer: B</b></p>
+</div>
+
+<div class="question">
+<p><b>11. Determinant of [1 2; 3 4] is:</b></p>
+<p>(a) 10</p>
+<p>(b) −2 ✅</p>
+<p>(c) 2</p>
+<p>(d) −10</p>
+<p><b>Answer: B</b></p>
+</div>
+
+<div class="question">
+<p><b>12. Diagonal matrix with equal elements is:</b></p>
+<p>(a) Scalar Matrix ✅</p>
+<p>(b) Identity</p>
+<p>(c) Unit</p>
+<p>(d) Null</p>
+<p><b>Answer: A</b></p>
+</div>
+
+<div class="question">
+<p><b>13. Which is NOT true?</b></p>
+<p>(a) Associative</p>
+<p>(b) Distributive</p>
+<p>(c) Commutative ❌</p>
+<p>(d) Identity</p>
+<p><b>Answer: C</b></p>
+</div>
+
+<div class="question">
+<p><b>14. Inverse exists if:</b></p>
+<p>(a) |A| = 0</p>
+<p>(b) Rectangular</p>
+<p>(c) |A| ≠ 0 ✅</p>
+<p>(d) Symmetric</p>
+<p><b>Answer: C</b></p>
+</div>
+
+<div class="question">
+<p><b>15. |kA| =</b></p>
+<p>(a) k|A|</p>
+<p>(b) kⁿ|A| ✅</p>
+<p>(c) nᵏ|A|</p>
+<p>(d) |A|/k</p>
+<p><b>Answer: B</b></p>
+</div>
+
+<div class="question">
+<p><b>16. Adjoint of [a b; c d] is:</b></p>
+<p>(a) [d −b; −c a] ✅</p>
+<p>(b) [a c; b d]</p>
+<p>(c) [−d b; c −a]</p>
+<p>(d) [d b; c a]</p>
+<p><b>Answer: A</b></p>
+</div>
+
+<div class="question">
+<p><b>17. If A is 2×3 and B is 3×2, BA is:</b></p>
+<p>(a) 2 × 2</p>
+<p>(b) 3 × 3 ✅</p>
+<p>(c) 2 × 3</p>
+<p>(d) 3 × 2</p>
+<p><b>Answer: B</b></p>
+</div>
+
+<div class="question">
+<p><b>18. Matrix with equal rows & columns:</b></p>
+<p>(a) Rectangular</p>
+<p>(b) Row</p>
+<p>(c) Square ✅</p>
+<p>(d) Column</p>
+<p><b>Answer: C</b></p>
+</div>
+
+<div class="question">
+<p><b>19. Transpose of column matrix is:</b></p>
+<p>(a) Square</p>
+<p>(b) Row Matrix ✅</p>
+<p>(c) Null</p>
+<p>(d) Diagonal</p>
+<p><b>Answer: B</b></p>
+</div>
+
+<div class="question">
+<p><b>20. A + Aᵀ is always:</b></p>
+<p>(a) Skew-symmetric</p>
+<p>(b) Symmetric ✅</p>
+<p>(c) Identity</p>
+<p>(d) Singular</p>
+<p><b>Answer: B</b></p>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>

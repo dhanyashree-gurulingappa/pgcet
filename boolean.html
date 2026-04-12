@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Boolean Algebra</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#1E3A8A,#2563EB);
+color:white;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2{
+margin-top:20px;
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:10px;
+line-height:1.6;
+}
+
+ul{
+margin-left:20px;
+margin-bottom:10px;
+}
+
+.formula{
+background:rgba(255,255,255,0.15);
+padding:10px;
+border-radius:8px;
+margin:10px 0;
+font-weight:bold;
+}
+
+.question{
+background:rgba(255,255,255,0.15);
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Boolean Algebra</h1>
+
+<div class="container">
+
+<p>
+Boolean Algebra is a branch of mathematics that deals with variables that have only two possible values — typically denoted as 0 and 1 (or false and true). It focuses on binary variables and logic operations such as AND, OR, and NOT.
+</p>
+
+<p>
+Boolean Algebra provides a formal way to represent and manipulate logical statements and binary operations.
+</p>
+
+<p>
+It is the mathematical foundation of digital electronics, computer logic, and programming conditions.
+</p>
+
+<h2>Logical Operations</h2>
+
+<p>Various operations are used in Boolean algebra, but the basic operations are:</p>
+
+<p>• NOT Operation</p>
+<p>• AND Operation</p>
+<p>• OR Operation</p>
+
+<h2>3 Basic Boolean Operations</h2>
+
+<div class="formula">NOT : A' or ¬A</div>
+<div class="formula">AND : A . B</div>
+<div class="formula">OR : A + B</div>
+
+<h2>Negation (NOT)</h2>
+<p>If A = 1 then A' = 0</p>
+<p>If A = 0 then A' = 1</p>
+
+<h2>AND Operation</h2>
+<p>A . B = 1 only if both are 1</p>
+
+<h2>OR Operation</h2>
+<p>A + B = 1 if any one is 1</p>
+
+<h2>Boolean Laws</h2>
+
+<div class="formula">A + 0 = A</div>
+<div class="formula">A . 1 = A</div>
+<div class="formula">A + A = A</div>
+<div class="formula">A . A = A</div>
+<div class="formula">A + A' = 1</div>
+<div class="formula">A . A' = 0</div>
+
+<h2>De Morgan’s Laws</h2>
+
+<div class="formula">(A.B)' = A' + B'</div>
+<div class="formula">(A + B)' = A' . B'</div>
+
+<h2>Truth Table</h2>
+
+<div class="formula">
+A B | A+B | A.B<br>
+0 0 |  0  |  0<br>
+0 1 |  1  |  0<br>
+1 0 |  1  |  0<br>
+1 1 |  1  |  1
+</div>
+
+<hr>
+
+<h2>Summary Table</h2>
+
+<div class="formula">
+AND, OR, NOT are basic operations used in Boolean Algebra used in digital circuits.
+</div>
+
+<!-- ================= QUESTIONS ================= -->
+
+<h2>Practice Questions (20 MCQs)</h2>
+
+<div class="question">
+<p><b>1. Boolean variables can take values:</b></p>
+<p>(a) 0 and 1</p>
+<p>(b) 1 and 2</p>
+<p>(c) -1 and 1</p>
+<p>(d) 0 and 2</p>
+<p><b>Answer: (a)</b></p>
+</div>
+
+<div class="question">
+<p><b>2. AND operation is represented by:</b></p>
+<p>(a) +</p>
+<p>(b) .</p>
+<p>(c) '</p>
+<p>(d) /</p>
+<p><b>Answer: (b)</b></p>
+</div>
+
+<div class="question">
+<p><b>3. OR operation is represented by:</b></p>
+<p>(a) +</p>
+<p>(b) .</p>
+<p>(c) '</p>
+<p>(d) *</p>
+<p><b>Answer: (a)</b></p>
+</div>
+
+<div class="question">
+<p><b>4. NOT of 1 is:</b></p>
+<p>(a) 1</p>
+<p>(b) 0</p>
+<p>(c) 2</p>
+<p>(d) -1</p>
+<p><b>Answer: (b)</b></p>
+</div>
+
+<div class="question">
+<p><b>5. A . 0 equals:</b></p>
+<p>(a) A</p>
+<p>(b) 1</p>
+<p>(c) 0</p>
+<p>(d) NOT A</p>
+<p><b>Answer: (c)</b></p>
+</div>
+
+<div class="question">
+<p><b>6. A + 1 equals:</b></p>
+<p>(a) A</p>
+<p>(b) 1</p>
+<p>(c) 0</p>
+<p>(d) A'</p>
+<p><b>Answer: (b)</b></p>
+</div>
+
+<div class="question">
+<p><b>7. A . 1 equals:</b></p>
+<p>(a) 0</p>
+<p>(b) 1</p>
+<p>(c) A</p>
+<p>(d) A'</p>
+<p><b>Answer: (c)</b></p>
+</div>
+
+<div class="question">
+<p><b>8. A + A' equals:</b></p>
+<p>(a) 0</p>
+<p>(b) 1</p>
+<p>(c) A</p>
+<p>(d) A'</p>
+<p><b>Answer: (b)</b></p>
+</div>
+
+<div class="question">
+<p><b>9. A . A' equals:</b></p>
+<p>(a) 0</p>
+<p>(b) 1</p>
+<p>(c) A</p>
+<p>(d) A'</p>
+<p><b>Answer: (a)</b></p>
+</div>
+
+<div class="question">
+<p><b>10. (A.B)' equals:</b></p>
+<p>(a) A + B</p>
+<p>(b) A' + B'</p>
+<p>(c) A . B</p>
+<p>(d) A' . B'</p>
+<p><b>Answer: (b)</b></p>
+</div>
+
+<div class="question">
+<p><b>11. (A + B)' equals:</b></p>
+<p>(a) A' . B'</p>
+<p>(b) A' + B'</p>
+<p>(c) A . B</p>
+<p>(d) A + B</p>
+<p><b>Answer: (a)</b></p>
+</div>
+
+<div class="question">
+<p><b>12. Identity law A + 0 =</b></p>
+<p>(a) 0</p>
+<p>(b) 1</p>
+<p>(c) A</p>
+<p>(d) A'</p>
+<p><b>Answer: (c)</b></p>
+</div>
+
+<div class="question">
+<p><b>13. Identity law A . 1 =</b></p>
+<p>(a) 0</p>
+<p>(b) 1</p>
+<p>(c) A</p>
+<p>(d) A'</p>
+<p><b>Answer: (c)</b></p>
+</div>
+
+<div class="question">
+<p><b>14. Which is NOT a Boolean operator?</b></p>
+<p>(a) AND</p>
+<p>(b) OR</p>
+<p>(c) NOT</p>
+<p>(d) ADD</p>
+<p><b>Answer: (d)</b></p>
+</div>
+
+<div class="question">
+<p><b>15. Output of AND gate is 1 when:</b></p>
+<p>(a) Any input is 1</p>
+<p>(b) Both inputs are 1</p>
+<p>(c) Both inputs are 0</p>
+<p>(d) One input is 0</p>
+<p><b>Answer: (b)</b></p>
+</div>
+
+<div class="question">
+<p><b>16. Output of OR gate is 0 when:</b></p>
+<p>(a) Both inputs are 1</p>
+<p>(b) Any input is 1</p>
+<p>(c) Both inputs are 0</p>
+<p>(d) One input is 1</p>
+<p><b>Answer: (c)</b></p>
+</div>
+
+<div class="question">
+<p><b>17. NOT gate is also called:</b></p>
+<p>(a) AND gate</p>
+<p>(b) Inverter</p>
+<p>(c) OR gate</p>
+<p>(d) Buffer</p>
+<p><b>Answer: (b)</b></p>
+</div>
+
+<div class="question">
+<p><b>18. Boolean Algebra is used in:</b></p>
+<p>(a) Biology</p>
+<p>(b) Digital circuits</p>
+<p>(c) Chemistry</p>
+<p>(d) Geography</p>
+<p><b>Answer: (b)</b></p>
+</div>
+
+<div class="question">
+<p><b>19. Complement of A means:</b></p>
+<p>(a) A + 1</p>
+<p>(b) A . 1</p>
+<p>(c) NOT A</p>
+<p>(d) A + A</p>
+<p><b>Answer: (c)</b></p>
+</div>
+
+<div class="question">
+<p><b>20. Boolean output is always:</b></p>
+<p>(a) 0 or 1</p>
+<p>(b) 1 or 2</p>
+<p>(c) -1 or 1</p>
+<p>(d) 0 or 2</p>
+<p><b>Answer: (a)</b></p>
+</div>
+
+</div>
+
+</body>
+</html>

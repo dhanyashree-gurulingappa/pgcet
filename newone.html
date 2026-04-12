@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Web-Based Study Kit & Exam Readiness</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+background:linear-gradient(135deg,#9400D3,#8A2BE2);
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+/* Floating Circles */
+
+.circle{
+position:absolute;
+border-radius:50%;
+background:rgba(255,255,255,0.2);
+animation:float 8s infinite ease-in-out;
+}
+
+.circle:nth-child(1){ width:150px;height:150px;top:10%;left:15%; }
+.circle:nth-child(2){ width:200px;height:200px;bottom:10%;right:15%;animation-delay:2s; }
+.circle:nth-child(3){ width:100px;height:100px;bottom:20%;left:20%;animation-delay:4s; }
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-30px);}
+100%{transform:translateY(0);}
+}
+
+/* Main container */
+
+.container{
+text-align:center;
+background:rgba(255,255,255,0.15);
+padding:50px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+box-shadow:0 10px 40px rgba(0,0,0,0.3);
+animation:fadeIn 2s ease;
+width:85%;
+max-width:700px;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+font-size:32px;
+margin-bottom:15px;
+}
+
+.tagline{
+font-size:16px;
+margin-bottom:20px;
+opacity:0.9;
+}
+
+/* Button */
+
+.btn{
+padding:12px 30px;
+margin:10px 0;
+border:none;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+transition:0.4s;
+background:white;
+color:#8A2BE2;
+font-weight:bold;
+}
+
+.btn:hover{
+background:#8A2BE2;
+color:white;
+transform:scale(1.1);
+box-shadow:0 0 15px white;
+}
+
+/* SEARCH BAR */
+
+.search-box{
+margin-top:20px;
+}
+
+.search-box input{
+padding:12px;
+width:80%;
+border-radius:25px;
+border:none;
+outline:none;
+font-size:15px;
+}
+
+.search-box button{
+margin-top:10px;
+}
+
+/* Suggestions */
+
+#suggestions{
+margin-top:10px;
+max-height:150px;
+overflow-y:auto;
+text-align:left;
+}
+
+#suggestions div{
+padding:8px;
+background:white;
+color:#333;
+margin:3px 0;
+border-radius:5px;
+cursor:pointer;
+}
+
+#suggestions div:hover{
+background:#ddd;
+}
+
+/* Clock */
+
+#clock{
+margin-top:15px;
+font-size:16px;
+}
+
+/* Quote */
+
+.quote{
+margin-top:15px;
+font-style:italic;
+}
+
+/* Footer */
+
+footer{
+position:absolute;
+bottom:10px;
+font-size:14px;
+opacity:0.8;
+}
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<div class="container">
+
+<h1>Web-Based End-to-End Study Kit</h1>
+
+<p class="tagline">
+Your Smart Companion for PGCET Preparation 🚀
+</p>
+
+<!-- SEARCH -->
+<div class="search-box">
+
+<input type="text" id="search" placeholder="Search topic (e.g. algebra, probability...)">
+
+<div id="suggestions"></div>
+
+<button class="btn" onclick="searchPage()">Search</button>
+
+</div>
+
+<!-- Optional Start Button -->
+<a href="stream.html">
+<button class="btn">🚀 Get Started</button>
+</a>
+
+<!-- Clock -->
+<p id="clock"></p>
+
+<!-- Quote -->
+<p class="quote">
+"Success is the sum of small efforts repeated daily."
+</p>
+
+</div>
+
+<footer>
+© 2026 | BCA Final Year Project
+</footer>
+
+<script>
+
+if(!localStorage.getItem("user")){
+window.location.href="login.html";
+}
+
+/* FILE MAP */
+const pages = {
+"algebra":"algebra.html",
+"analytical reasoning":"analytical_reasoning.html",
+"ap":"AP.html",
+"arithmetic":"arithmetic.html",
+"averages":"averages.html",
+"binomial":"binomial.html",
+"blood":"blood.html",
+"boolean":"boolean.html",
+"calendar":"calendar.html",
+"circle":"circle.html",
+"clock":"clock.html",
+"coding":"coding.html",
+"comprehension":"comprehension.html",
+"computer":"computer_topic.html",
+"coordinates":"coordinates.html",
+"correlation":"correlation.html",
+"cpu":"CPU.html",
+"dispersion":"despersion.html",
+"determinants":"determinants.html",
+"distance":"distance.html",
+"ellipse":"ellipse.html",
+"english":"english.html",
+"equations":"equations.html",
+"events":"events.html",
+"factorization":"factorization.html",
+"frequency":"frequency.html",
+"general awareness":"general_awareness.html",
+"grammar":"Grammar.html",
+"hyperbola":"hyperbola.html",
+"identities":"identities.html",
+"input output":"input_output.html",
+"inverse":"inverse.html",
+"line":"line.html",
+"logarithms":"logarithms.html",
+"logical":"logical_topics.html",
+"math":"math_topics.html",
+"matrices":"matrices.html",
+"mba":"mba.topics.html",
+"mca":"mca.topics.html",
+"memory":"memory.html",
+"midpoint":"midpoint.html",
+"networks":"networks.html",
+"number system":"number_system.html",
+"os":"operatinngsystem.html",
+"operations":"operations.html",
+"organization":"organization.html",
+"parabola":"parabola.html",
+"percentage":"percentage.html",
+"permutations":"permutations.html",
+"probability":"probability.html",
+"programming":"programming_languages.html",
+"quadratic":"quadratic.html",
+"random":"random.html",
+"ratio":"ratioandproportion.html",
+"coordinates rectangular":"rectangular_coordinates.html",
+"seating":"seating_arraingments.html",
+"sentence":"sentancestructure.html",
+"sets":"sets.html",
+"skewness":"skewness.html",
+"stream":"stream.html",
+"synonyms":"synonyms_antonyms.html",
+"time distance":"time_distance.html",
+"time work":"timeandwork.html",
+"triangle":"triangle.html",
+"trigonometry":"trigonometry.html",
+"vocabulary":"vocabulary_building.html",
+"web":"web_application.html"
+};
+
+/* SEARCH FUNCTION */
+function searchPage(){
+let input = document.getElementById("search").value.toLowerCase();
+
+if(pages[input]){
+window.location.href = pages[input];
+}else{
+alert("Topic not found!");
+}
+}
+<p id="welcome"></p>
+
+
+document.getElementById("welcome").innerHTML =
+"Welcome " + localStorage.getItem("user");
+
+/* AUTO SUGGEST */
+document.getElementById("search").addEventListener("keyup", function(){
+let input = this.value.toLowerCase();
+let suggestions = document.getElementById("suggestions");
+suggestions.innerHTML = "";
+
+if(input==="") return;
+
+for(let key in pages){
+if(key.includes(input)){
+let div = document.createElement("div");
+div.innerHTML = key;
+div.onclick = ()=>{
+window.location.href = pages[key];
+};
+suggestions.appendChild(div);
+}
+}
+});
+
+/* CLOCK */
+setInterval(()=>{
+document.getElementById("clock").innerHTML = new Date().toLocaleTimeString();
+},1000);
+
+</script>
+
+</body>
+</html>

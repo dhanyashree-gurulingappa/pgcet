@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MBA PGCET Topics</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', sans-serif;
+}
+
+body{
+height:100vh;
+background: linear-gradient(135deg, #8A2BE2, #4B0082);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+overflow:hidden;
+}
+
+/* 🔥 PYQs Button */
+.pyq-btn{
+position:absolute;
+top:20px;
+right:20px;
+padding:10px 18px;
+border:none;
+border-radius:25px;
+background:white;
+color:#4B0082;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.pyq-btn:hover{
+background:#4B0082;
+color:white;
+transform:scale(1.1);
+}
+
+/* 🔥 MOCK TEST BUTTON (RIGHT SIDE BELOW PYQs) */
+.mock-btn{
+position:absolute;
+top:70px;
+right:20px;
+padding:10px 18px;
+border:none;
+border-radius:25px;
+background:#f8f7f6;
+color:#4B0082;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.mock-btn:hover{
+background:#4B0082;
+color:white;
+transform:scale(1.1);
+}
+
+/* Background Animation */
+body::before{
+content:"";
+position:absolute;
+width:700px;
+height:700px;
+background:rgba(255,255,255,0.05);
+border-radius:50%;
+top:-200px;
+left:-200px;
+animation: moveBg 12s infinite alternate ease-in-out;
+}
+
+@keyframes moveBg{
+from{transform:translate(0,0);}
+to{transform:translate(150px,150px);}
+}
+
+h1{
+margin-bottom:40px;
+font-size:34px;
+animation:fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.topics-container{
+display:grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap:25px;
+width:85%;
+max-width:900px;
+animation:fadeIn 2s ease;
+}
+
+.card{
+background: rgba(255,255,255,0.15);
+padding:40px 20px;
+border-radius:20px;
+text-align:center;
+backdrop-filter:blur(12px);
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+cursor:pointer;
+transition:0.4s ease;
+position:relative;
+overflow:hidden;
+}
+
+.card:hover{
+transform:translateY(-12px) scale(1.05);
+background: rgba(255,255,255,0.25);
+box-shadow:0 0 25px rgba(255,255,255,0.6);
+}
+
+.card::before{
+content:"";
+position:absolute;
+width:0%;
+height:100%;
+left:0;
+top:0;
+background:rgba(255,255,255,0.2);
+transition:0.5s;
+}
+
+.card:hover::before{
+width:100%;
+}
+
+.card h2{
+font-size:22px;
+}
+
+footer{
+position:absolute;
+bottom:15px;
+font-size:14px;
+opacity:0.8;
+}
+
+@media(max-width:600px){
+h1{font-size:24px;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- 🔥 PYQs BUTTON -->
+<a href="https://drive.google.com/drive/folders/1nVsI_C-9_3PeVas59UdWbI8MP0IY6lBY" target="_blank">
+<button class="pyq-btn">📄 PYQs</button>
+</a>
+
+<!-- 🔥 MOCK TEST BUTTON -->
+<button class="mock-btn" onclick="location.href='mocktestmba.html'">
+🧠 Mock Test
+</button>
+
+<h1>MBA PGCET Topics</h1>
+
+<div class="topics-container">
+
+<div class="card" onclick="location.href='math_topics.html'">
+<h2>Mathematics</h2>
+</div>
+
+<div class="card" onclick="location.href='logical_topics.html'">
+<h2>Logical Reasoning</h2>
+</div>
+
+<div class="card" onclick="location.href='computer_topic.html'">
+<h2>Computer Awareness</h2>
+</div>
+
+<div class="card" onclick="location.href='english.html'">
+<h2>English</h2>
+</div>
+
+<div class="card" onclick="location.href='general_awareness.html'">
+<h2>General Awareness</h2>
+</div>
+
+</div>
+
+<footer>
+© 2026 | MBA Study Module
+</footer>
+
+</body>
+</html>

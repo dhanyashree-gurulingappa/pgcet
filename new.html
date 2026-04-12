@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Web-Based Study Kit & Exam Readiness</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+background:linear-gradient(135deg,#9400D3,#8A2BE2);
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+/* Floating Circles */
+
+.circle{
+position:absolute;
+border-radius:50%;
+background:rgba(255,255,255,0.2);
+animation:float 8s infinite ease-in-out;
+}
+
+.circle:nth-child(1){
+width:150px;
+height:150px;
+top:10%;
+left:15%;
+}
+
+.circle:nth-child(2){
+width:200px;
+height:200px;
+bottom:10%;
+right:15%;
+animation-delay:2s;
+}
+
+.circle:nth-child(3){
+width:100px;
+height:100px;
+bottom:20%;
+left:20%;
+animation-delay:4s;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-30px);}
+100%{transform:translateY(0);}
+}
+
+/* Main container */
+
+.container{
+text-align:center;
+background:rgba(255,255,255,0.15);
+padding:50px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+box-shadow:0 10px 40px rgba(0,0,0,0.3);
+animation:fadeIn 2s ease;
+width:85%;
+max-width:700px;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+font-size:32px;
+margin-bottom:15px;
+transition:0.3s;
+}
+
+h1:hover{
+text-shadow:0 0 15px white;
+}
+
+/* Tagline */
+
+.tagline{
+font-size:16px;
+margin-bottom:20px;
+opacity:0.9;
+}
+
+/* Button */
+
+.btn{
+padding:12px 30px;
+margin:15px 0;
+border:none;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+transition:0.4s;
+background:white;
+color:#8A2BE2;
+font-weight:bold;
+}
+
+.btn:hover{
+background:#8A2BE2;
+color:white;
+transform:scale(1.1);
+box-shadow:0 0 15px white;
+}
+
+/* Features */
+
+.features{
+margin-top:15px;
+font-size:14px;
+line-height:1.6;
+}
+
+/* Progress Bar */
+
+.progress{
+margin-top:20px;
+}
+
+.bar{
+width:100%;
+height:10px;
+background:#ddd;
+border-radius:10px;
+margin-top:5px;
+}
+
+.fill{
+width:70%;
+height:10px;
+background:#8A2BE2;
+border-radius:10px;
+}
+
+/* Clock */
+
+#clock{
+margin-top:15px;
+font-size:16px;
+}
+
+/* Quote */
+
+.quote{
+margin-top:15px;
+font-style:italic;
+opacity:0.9;
+}
+
+/* Credit */
+
+.credit{
+margin-top:15px;
+font-size:14px;
+}
+
+/* Footer */
+
+footer{
+position:absolute;
+bottom:10px;
+font-size:14px;
+opacity:0.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<div class="container">
+
+<h1>Web-Based End-to-End Study Kit</h1>
+
+<p class="tagline">
+Your Smart Companion for PGCET Preparation 🚀
+</p>
+
+<a href="stream.html">
+<button class="btn">🚀 Get Started</button>
+</a>
+
+<!-- Progress -->
+<div class="progress">
+<p>Preparation Progress</p>
+<div class="bar">
+<div class="fill"></div>
+</div>
+</div>
+
+<!-- Clock -->
+<p id="clock"></p>
+
+<!-- Quote -->
+<p class="quote">
+"Success is the sum of small efforts repeated daily."
+</p>
+
+<!-- Credit -->
+<p class="credit">
+Created by: Diaa 💜
+</p>
+
+</div>
+
+<footer>
+© 2026 | BCA Final Year Project
+</footer>
+
+<script>
+setInterval(()=>{
+document.getElementById("clock").innerHTML = new Date().toLocaleTimeString();
+},1000);
+
+</script>
+
+</body>
+</html>

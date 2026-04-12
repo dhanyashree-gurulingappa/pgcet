@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Select Your Stream</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body{
+            height:100vh;
+            background: linear-gradient(135deg, #5A4FCF, #8F00FF);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            overflow:hidden;
+            color:white;
+        }
+
+        /* Animated Background Glow */
+        body::before{
+            content:"";
+            position:absolute;
+            width:600px;
+            height:600px;
+            background:rgba(255,255,255,0.08);
+            border-radius:50%;
+            top:-150px;
+            left:-150px;
+            animation: moveGlow 10s infinite alternate;
+        }
+
+        body::after{
+            content:"";
+            position:absolute;
+            width:500px;
+            height:500px;
+            background:rgba(255,255,255,0.05);
+            border-radius:50%;
+            bottom:-150px;
+            right:-150px;
+            animation: moveGlow 12s infinite alternate-reverse;
+        }
+
+        @keyframes moveGlow{
+            from{transform:translate(0,0);}
+            to{transform:translate(100px,100px);}
+        }
+
+        .container{
+            text-align:center;
+            background:rgba(255,255,255,0.15);
+            padding:60px 40px;
+            border-radius:25px;
+            backdrop-filter:blur(12px);
+            box-shadow:0 15px 40px rgba(0,0,0,0.3);
+            width:90%;
+            max-width:600px;
+            animation: fadeIn 1.8s ease;
+        }
+
+        @keyframes fadeIn{
+            from{opacity:0; transform:translateY(50px);}
+            to{opacity:1; transform:translateY(0);}
+        }
+
+        h1{
+            font-size:32px;
+            margin-bottom:40px;
+        }
+
+        .stream-buttons{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            flex-wrap:wrap;
+        }
+
+        .btn{
+            padding:18px 40px;
+            border:none;
+            border-radius:40px;
+            font-size:18px;
+            cursor:pointer;
+            font-weight:bold;
+            background:white;
+            color:#5A4FCF;
+            transition:0.4s ease;
+            position:relative;
+            overflow:hidden;
+        }
+
+        .btn:hover{
+            transform:scale(1.1);
+            background:#8F00FF;
+            color:white;
+            box-shadow:0 0 20px rgba(255,255,255,0.7);
+        }
+
+        .btn::before{
+            content:"";
+            position:absolute;
+            width:0%;
+            height:100%;
+            left:0;
+            top:0;
+            background:rgba(255,255,255,0.2);
+            transition:0.4s;
+        }
+
+        .btn:hover::before{
+            width:100%;
+        }
+
+        footer{
+            position:absolute;
+            bottom:15px;
+            font-size:14px;
+            opacity:0.8;
+        }
+
+        @media(max-width:600px){
+            h1{font-size:24px;}
+            .btn{font-size:16px; padding:15px 30px;}
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Select Your Stream</h1>
+
+        <div class="stream-buttons">
+            <a href="mba.topics.html">
+            <button class="btn">MBA</button>
+            <a href="mca.topics.html">
+    <button class="btn">MCA</button>  
+</a>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 | Study Kit & Exam Readiness
+    </footer>
+
+    <script>
+        function selectStream(stream){
+            alert("You selected " + stream + " Stream");
+            // Later you can redirect:
+            // window.location.href = stream.toLowerCase() + ".html";
+        }
+    </script>
+
+</body>
+</html>

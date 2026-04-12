@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Correlation and Regression</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0d522b,#0d581d);
+color:white;
+padding:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,0.1);
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+h2{
+margin-top:20px;
+margin-bottom:10px;
+}
+
+p{
+margin-bottom:10px;
+line-height:1.6;
+}
+
+ul{
+margin-left:20px;
+margin-bottom:10px;
+}
+
+.formula{
+background:rgba(255,255,255,0.15);
+padding:10px;
+border-radius:8px;
+margin:10px 0;
+font-weight:bold;
+}
+
+.exercise{
+margin-top:30px;
+}
+
+.question{
+background:rgba(255,255,255,0.15);
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Correlation and Regression</h1>
+
+<div class="container">
+
+<h2>Introduction</h2>
+
+<p>
+Correlation and regression are statistical tools used to study relationships between variables. Correlation measures strength and direction, while regression helps in prediction.
+</p>
+
+
+
+<h2>Correlation</h2>
+
+<p>Correlation measures how two variables move together.</p>
+
+<ul>
+<li><b>Positive Correlation:</b> Both increase together</li>
+<li><b>Negative Correlation:</b> One increases, other decreases</li>
+<li><b>No Correlation:</b> No relation</li>
+</ul>
+
+<div class="formula">Correlation Coefficient (r) lies between -1 and +1</div>
+
+
+
+<h2>Types of Correlation</h2>
+
+<ul>
+<li>Pearson Correlation</li>
+<li>Spearman Rank Correlation</li>
+<li>Kendall’s Tau</li>
+</ul>
+
+
+
+<h2>Regression</h2>
+
+<p>Regression predicts values based on relationships.</p>
+
+<ul>
+<li>Simple Linear Regression</li>
+<li>Multiple Regression</li>
+<li>Logistic Regression</li>
+<li>Polynomial Regression</li>
+</ul>
+
+<div class="formula">Y = a + bX</div>
+
+
+
+<h2>Important Formulas</h2>
+
+<div class="formula">r = Σ(X - X̄)(Y - Ȳ) / √[Σ(X - X̄)² Σ(Y - Ȳ)²]</div>
+<div class="formula">Y = a + bX</div>
+
+
+
+<h2>Practice Questions</h2>
+
+<div class="exercise">
+
+<div class="question">
+<p><b>1. Range of correlation coefficient is</b></p>
+<p>(a) 0 to 1</p>
+<p>(b) -1 to 1 ✅</p>
+<p>(c) -2 to 2</p>
+<p>(d) 0 to 10</p>
+</div>
+
+<div class="question">
+<p><b>2. Perfect positive correlation value is</b></p>
+<p>(a) 0</p>
+<p>(b) -1</p>
+<p>(c) 1 ✅</p>
+<p>(d) 0.5</p>
+</div>
+
+<div class="question">
+<p><b>3. If r = 0, it means</b></p>
+<p>(a) Strong relation</p>
+<p>(b) Weak relation</p>
+<p>(c) No correlation ✅</p>
+<p>(d) Perfect relation</p>
+</div>
+
+<div class="question">
+<p><b>4. Regression is used for</b></p>
+<p>(a) Classification</p>
+<p>(b) Prediction ✅</p>
+<p>(c) Sorting</p>
+<p>(d) Grouping</p>
+</div>
+
+<div class="question">
+<p><b>5. Equation of regression line</b></p>
+<p>(a) X + Y</p>
+<p>(b) Y = a + bX ✅</p>
+<p>(c) XY = 1</p>
+<p>(d) X/Y</p>
+</div>
+
+<div class="question">
+<p><b>6. If r = -1, relation is</b></p>
+<p>(a) Positive</p>
+<p>(b) No relation</p>
+<p>(c) Perfect negative ✅</p>
+<p>(d) Weak</p>
+</div>
+
+<div class="question">
+<p><b>7. Pearson correlation measures</b></p>
+<p>(a) Non-linear</p>
+<p>(b) Linear relation ✅</p>
+<p>(c) Random relation</p>
+<p>(d) Circular relation</p>
+</div>
+
+<div class="question">
+<p><b>8. Dependent variable is</b></p>
+<p>(a) X</p>
+<p>(b) Y ✅</p>
+<p>(c) Both</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>9. Independent variable is</b></p>
+<p>(a) Y</p>
+<p>(b) X ✅</p>
+<p>(c) Both</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>10. Slope in regression is</b></p>
+<p>(a) a</p>
+<p>(b) b ✅</p>
+<p>(c) X</p>
+<p>(d) Y</p>
+</div>
+
+<div class="question">
+<p><b>11. Correlation does not imply</b></p>
+<p>(a) Relation</p>
+<p>(b) Causation ✅</p>
+<p>(c) Dependency</p>
+<p>(d) Variation</p>
+</div>
+
+<div class="question">
+<p><b>12. Strong correlation value</b></p>
+<p>(a) 0.1</p>
+<p>(b) 0.9 ✅</p>
+<p>(c) 0</p>
+<p>(d) -0.1</p>
+</div>
+
+<div class="question">
+<p><b>13. Weak correlation value</b></p>
+<p>(a) 0.05 ✅</p>
+<p>(b) 0.8</p>
+<p>(c) 1</p>
+<p>(d) -1</p>
+</div>
+
+<div class="question">
+<p><b>14. Spearman method uses</b></p>
+<p>(a) Raw data</p>
+<p>(b) Ranks ✅</p>
+<p>(c) Graphs</p>
+<p>(d) Tables</p>
+</div>
+
+<div class="question">
+<p><b>15. If both variables increase, correlation is</b></p>
+<p>(a) Negative</p>
+<p>(b) Positive ✅</p>
+<p>(c) Zero</p>
+<p>(d) Random</p>
+</div>
+
+<div class="question">
+<p><b>16. Regression line predicts</b></p>
+<p>(a) X</p>
+<p>(b) Y ✅</p>
+<p>(c) Both</p>
+<p>(d) None</p>
+</div>
+
+<div class="question">
+<p><b>17. Perfect negative correlation</b></p>
+<p>(a) 1</p>
+<p>(b) 0</p>
+<p>(c) -1 ✅</p>
+<p>(d) 2</p>
+</div>
+
+<div class="question">
+<p><b>18. Correlation coefficient symbol</b></p>
+<p>(a) x</p>
+<p>(b) r ✅</p>
+<p>(c) y</p>
+<p>(d) z</p>
+</div>
+
+<div class="question">
+<p><b>19. Regression helps in</b></p>
+<p>(a) Estimation ✅</p>
+<p>(b) Deletion</p>
+<p>(c) Sorting</p>
+<p>(d) Counting</p>
+</div>
+
+<div class="question">
+<p><b>20. If r is close to 1, relation is</b></p>
+<p>(a) Weak</p>
+<p>(b) Strong positive ✅</p>
+<p>(c) Negative</p>
+<p>(d) Zero</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
